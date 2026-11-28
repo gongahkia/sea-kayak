@@ -6160,6 +6160,13 @@
     "citation": ""
   },
   {
+    "url": "https://lawgazette.com.sg/feature/beyond-precedents-the-high-stakes-reality-of-aviation-law-in-singapore/",
+    "title": "Beyond Precedents: The High-Stakes Reality of Aviation Law in Singapore",
+    "description": "Singapore’s rise as a global aviation hub has generated sophisticated legal work, yet the training of aviation lawyers has not kept pace. This article argues that competence in this field demands mor…",
+    "published": "2026-11-15T05:00:00+00:00",
+    "citation": ""
+  },
+  {
     "url": "https://lawgazette.com.sg/practice/practice-matters/professional-ethics-digest-2026/",
     "title": "Professional Ethics Digest 2026",
     "description": "A Practical Resource for Everyday Ethical Issues The landscape of legal practice is fraught with complex ethical dilemmas, requiring legal practitioners to balance their duties to the court, their cl…",
@@ -6206,13 +6213,6 @@
     "title": "Epieikeia in the Age of Algorithms: Reflections on Advocacy, AI, and the Soul of the Profession",
     "description": "I. The Question Beneath the Question I spent a day at TechLaw.Fest 2026 wandering the exhibition halls. The booths were impressive. Autonomous platforms drafted pleadings while I watched. Predictive…",
     "published": "2026-10-13T07:00:00+00:00",
-    "citation": ""
-  },
-  {
-    "url": "https://lawgazette.com.sg/practice/the-young-lawyer/on-work-too-much-too-little-and-whether-it-even-matters/",
-    "title": "On Work: Too Much, Too Little, and Whether It Even Matters",
-    "description": "Editor’s note: this is the first of a bimonthly column, in which our author will explore what it means to practice well. Perhaps you’re a young, or young-at-heart, practitioner, and you’ve been in pr…",
-    "published": "2026-10-13T06:00:00+00:00",
     "citation": ""
   },
   {
@@ -7371,25 +7371,11 @@
     "citation": "[2026] SGHC 244"
   },
   {
-    "url": "https://www.elitigation.sg/gd/s/2026_SGHC_242",
-    "title": "PUBLIC PROSECUTOR v DEX",
+    "url": "https://www.elitigation.sg/gd/s/2026_SGHC_239",
+    "title": "RBC TRUST COMPANY (SINGAPORE) LIMITED in its capacity as former Trustee of ESR-LOGOS REIT v CHIP SOON ALUMINIUM PRIVATE LIMITED",
     "description": "",
     "published": "2026-11-23T16:00:00+00:00",
-    "citation": "[2026] SGHC 242"
-  },
-  {
-    "url": "https://www.elitigation.sg/gd/s/2026_SGHC_243",
-    "title": "THE ROE CORPORATION & 2 Ors v BERHERO PTY LIMITED (TRADING AS ACUITY FUNDING)",
-    "description": "",
-    "published": "2026-11-23T16:00:00+00:00",
-    "citation": "[2026] SGHC 243"
-  },
-  {
-    "url": "https://www.elitigation.sg/gd/s/2026_SGDC_376",
-    "title": "PP v. Abdul Rahim Bin Mawasi",
-    "description": "",
-    "published": "2026-11-23T16:00:00+00:00",
-    "citation": "[2026] SGDC 376"
+    "citation": "[2026] SGHC 239"
   },
   {
     "url": "https://www.elitigation.sg/gd/s/2026_SGHCI_26",
@@ -7404,6 +7390,20 @@
     "description": "",
     "published": "2026-11-23T16:00:00+00:00",
     "citation": "[2026] SGDC 286"
+  },
+  {
+    "url": "https://www.elitigation.sg/gd/s/2026_SGHC_242",
+    "title": "PUBLIC PROSECUTOR v DEX",
+    "description": "",
+    "published": "2026-11-23T16:00:00+00:00",
+    "citation": "[2026] SGHC 242"
+  },
+  {
+    "url": "https://www.elitigation.sg/gd/s/2026_SGHC_243",
+    "title": "THE ROE CORPORATION & 2 Ors v BERHERO PTY LIMITED (TRADING AS ACUITY FUNDING)",
+    "description": "",
+    "published": "2026-11-23T16:00:00+00:00",
+    "citation": "[2026] SGHC 243"
   },
   {
     "url": "https://www.pdpc.gov.sg/organisations/regulations-decisions/enforcement-decisions/voluntary-undertaking-by-gmp-recruitment-services-pte-ltd",
@@ -9188,6 +9188,13 @@
     "title": "MAS: Consultation on Proposed Amendments to the Payment Services Act 2019 for Stablecoins Regulation",
     "description": "",
     "published": "2026-09-02T02:30:00+00:00",
+    "citation": ""
+  },
+  {
+    "url": "https://lawgazette.com.sg/practice/the-young-lawyer/on-work-too-much-too-little-and-whether-it-even-matters/",
+    "title": "On Work: Too Much, Too Little, and Whether It Even Matters",
+    "description": "Editor’s note: this is the first of a bimonthly column, in which our author will explore what it means to practice well. Perhaps you’re a young, or young-at-heart, practitioner, and you’ve been in pr…",
+    "published": "2026-10-13T06:00:00+00:00",
     "citation": ""
   },
   {
@@ -11319,10 +11326,10 @@
     "citation": ""
   },
   {
-    "url": "https://www.elitigation.sg/gd/s/2026_SGHC_239",
-    "title": "RBC TRUST COMPANY (SINGAPORE) LIMITED in its capacity as former Trustee of ESR-LOGOS REIT v CHIP SOON ALUMINIUM PRIVATE LIMITED",
+    "url": "https://www.elitigation.sg/gd/s/2026_SGDC_376",
+    "title": "PP v. Abdul Rahim Bin Mawasi",
     "description": "",
     "published": "2026-11-23T16:00:00+00:00",
-    "citation": "[2026] SGHC 239"
+    "citation": "[2026] SGDC 376"
   }
 ]

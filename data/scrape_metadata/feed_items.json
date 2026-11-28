@@ -81,7 +81,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.singaporelawwatch.sg/Portals/0/RSS/Judgments.xml": {
       "items": [
@@ -905,7 +905,7 @@
           "citation": "[2026] SGHCF 24"
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.singaporelawwatch.sg/Portals/0/RSS/Commentaries.xml": {
       "items": [
@@ -1855,7 +1855,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.singaporelawwatch.sg/Portals/0/RSS/Headlines.xml": {
       "items": [
@@ -2448,7 +2448,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.mlaw.gov.sg/feed.xml": {
       "items": [
@@ -2523,7 +2523,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://sso.agc.gov.sg/What's-New/New-Legislation/RSS": {
       "items": [
@@ -6096,7 +6096,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://smulexicon.com/feed/": {
       "items": [
@@ -6171,7 +6171,7 @@
           "citation": "[2025] SGCA 28"
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://singaporeinternationalarbitration.wordpress.com/feed/": {
       "items": [
@@ -6246,7 +6246,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://lawgazette.com.sg/feed/": {
       "items": [
@@ -6262,6 +6262,13 @@
           "title": "Why the EU AI Act Matters for International Arbitrations in Singapore",
           "description": "This article examines who the AI Act actually regulates in an arbitral context, how its reach may extend to Singapore-seated proceedings, what obligations may apply to participants outside the EU and…",
           "published": "2026-11-15T06:00:00+00:00",
+          "citation": ""
+        },
+        {
+          "url": "https://lawgazette.com.sg/feature/beyond-precedents-the-high-stakes-reality-of-aviation-law-in-singapore/",
+          "title": "Beyond Precedents: The High-Stakes Reality of Aviation Law in Singapore",
+          "description": "Singapore’s rise as a global aviation hub has generated sophisticated legal work, yet the training of aviation lawyers has not kept pace. This article argues that competence in this field demands mor…",
+          "published": "2026-11-15T05:00:00+00:00",
           "citation": ""
         },
         {
@@ -6312,16 +6319,9 @@
           "description": "I. The Question Beneath the Question I spent a day at TechLaw.Fest 2026 wandering the exhibition halls. The booths were impressive. Autonomous platforms drafted pleadings while I watched. Predictive…",
           "published": "2026-10-13T07:00:00+00:00",
           "citation": ""
-        },
-        {
-          "url": "https://lawgazette.com.sg/practice/the-young-lawyer/on-work-too-much-too-little-and-whether-it-even-matters/",
-          "title": "On Work: Too Much, Too Little, and Whether It Even Matters",
-          "description": "Editor’s note: this is the first of a bimonthly column, in which our author will explore what it means to practice well. Perhaps you’re a young, or young-at-heart, practitioner, and you’ve been in pr…",
-          "published": "2026-10-13T06:00:00+00:00",
-          "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/judgments-1": {
       "items": [
@@ -6396,7 +6396,7 @@
           "citation": "[2026] SGHC 239"
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/notices-and-directions": {
       "items": [
@@ -6471,7 +6471,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/commentaries": {
       "items": [
@@ -6546,7 +6546,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.lexology.com/email/rss.aspx?tagType=5&tagRef=155&tagTitle=%20Singapore&extrajr=&extrawr=": {
       "items": [
@@ -6761,7 +6761,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/continuing-legal-education": {
       "items": [
@@ -6836,7 +6836,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Advocacy-and-Procedure": {
       "items": [
@@ -6911,7 +6911,7 @@
           "citation": "[2023] SAL Prac 4"
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Construction-and-Infrastructure": {
       "items": [
@@ -6986,7 +6986,7 @@
           "citation": "[2023] SAL Prac 21"
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Corporate": {
       "items": [
@@ -7061,7 +7061,7 @@
           "citation": "[2018] SAL Prac 7"
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Crime": {
       "items": [
@@ -7136,7 +7136,7 @@
           "citation": "[2023] SAL Prac 11"
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Employment-Law": {
       "items": [
@@ -7211,7 +7211,7 @@
           "citation": "[2023] SAL Prac 1"
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Family-and-Personal-Law": {
       "items": [
@@ -7286,7 +7286,7 @@
           "citation": "[2025] SAL Prac 31"
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Technology": {
       "items": [
@@ -7361,7 +7361,7 @@
           "citation": "[2024] SAL Prac 21"
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Insolvency-and-Restructuring": {
       "items": [
@@ -7436,7 +7436,7 @@
           "citation": "[2023] SAL Prac 22"
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Transportation": {
       "items": [
@@ -7511,7 +7511,7 @@
           "citation": "[2022] SAL Prac 17"
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/Singapore-Academy-of-Law-Journal/Current-Issue": {
       "items": [
@@ -7586,7 +7586,7 @@
           "citation": "(2026) 38 SAcLJ 675"
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.elitigation.sg/gd": {
       "items": [
@@ -7626,25 +7626,11 @@
           "citation": "[2026] SGHC 244"
         },
         {
-          "url": "https://www.elitigation.sg/gd/s/2026_SGHC_242",
-          "title": "PUBLIC PROSECUTOR v DEX",
+          "url": "https://www.elitigation.sg/gd/s/2026_SGHC_239",
+          "title": "RBC TRUST COMPANY (SINGAPORE) LIMITED in its capacity as former Trustee of ESR-LOGOS REIT v CHIP SOON ALUMINIUM PRIVATE LIMITED",
           "description": "",
           "published": "2026-11-23T16:00:00+00:00",
-          "citation": "[2026] SGHC 242"
-        },
-        {
-          "url": "https://www.elitigation.sg/gd/s/2026_SGHC_243",
-          "title": "THE ROE CORPORATION & 2 Ors v BERHERO PTY LIMITED (TRADING AS ACUITY FUNDING)",
-          "description": "",
-          "published": "2026-11-23T16:00:00+00:00",
-          "citation": "[2026] SGHC 243"
-        },
-        {
-          "url": "https://www.elitigation.sg/gd/s/2026_SGDC_376",
-          "title": "PP v. Abdul Rahim Bin Mawasi",
-          "description": "",
-          "published": "2026-11-23T16:00:00+00:00",
-          "citation": "[2026] SGDC 376"
+          "citation": "[2026] SGHC 239"
         },
         {
           "url": "https://www.elitigation.sg/gd/s/2026_SGHCI_26",
@@ -7659,9 +7645,23 @@
           "description": "",
           "published": "2026-11-23T16:00:00+00:00",
           "citation": "[2026] SGDC 286"
+        },
+        {
+          "url": "https://www.elitigation.sg/gd/s/2026_SGHC_242",
+          "title": "PUBLIC PROSECUTOR v DEX",
+          "description": "",
+          "published": "2026-11-23T16:00:00+00:00",
+          "citation": "[2026] SGHC 242"
+        },
+        {
+          "url": "https://www.elitigation.sg/gd/s/2026_SGHC_243",
+          "title": "THE ROE CORPORATION & 2 Ors v BERHERO PTY LIMITED (TRADING AS ACUITY FUNDING)",
+          "description": "",
+          "published": "2026-11-23T16:00:00+00:00",
+          "citation": "[2026] SGHC 243"
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.pdpc.gov.sg/api/listing-api?listingtype=enforcement_decisions&itemsperpage=20&pathname=/organisations/regulations-decisions/enforcement-decisions&sort=latest&page=1": {
       "items": [
@@ -7881,7 +7881,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/dominance-and-conduct/": {
       "items": [
@@ -7935,7 +7935,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/mergers-and-acquisitions/": {
       "items": [
@@ -8010,7 +8010,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/consumer-protection--fair-trading-/": {
       "items": [
@@ -8085,7 +8085,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/commitments-and-remedies/": {
       "items": [
@@ -8160,7 +8160,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/government-advisories/": {
       "items": [
@@ -8235,7 +8235,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/market-studies/": {
       "items": [
@@ -8254,7 +8254,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-11-27T23:50:26.164+00:00"
+      "last_success_utc": "2026-11-28T22:18:36.288+00:00"
     }
   },
   "legacy": [
@@ -19492,6 +19492,97 @@
       "description": "",
       "published": "2026-11-23T16:00:00+00:00",
       "citation": "[2026] SGHC(I) 26"
+    },
+    {
+      "url": "https://www.singaporelawwatch.sg/Headlines/Chief-Justice-calls-for-greater-cooperation-international-support-for-rule-of-law",
+      "title": "Chief Justice calls for greater cooperation, international support for rule of law",
+      "description": "With the problems confronting courts becoming increasingly transnational, Singapore’s commitment to the rule of law must extend beyond its borders and include overseas partners, Chief Justice Sundare…",
+      "published": "2026-11-28T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.singaporelawwatch.sg/Headlines/Law-firm-Rajah-Tann-fined-for-data-breach-personal-info-of-over-100000-people-stolen",
+      "title": "Law firm Rajah & Tann fined for data breach;  personal info of over 100,000 people stolen",
+      "description": "The original fine amount was set at $317,000.",
+      "published": "2026-11-28T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.wongpartnership.com/frontend/web/upload/2026/11/16/SingaporeGoldMarket_CentralBankVaultingServiceandEnhancedGSTFramework1794812757.pdf",
+      "title": "Singapore gold market: Central Bank Vaulting Service and enhanced GST Framework",
+      "description": "This update highlights the key features of MAS’ central bank gold vaulting services, as well as an enhanced Goods and Services Tax framework for wholesale investment precious metal gold market activi…",
+      "published": "2026-11-27T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.allenandgledhill.com/sg/perspectives/articles/34841/sgkh-amendments-to-housing-developers-rules-enhancing-protection-for-home-buyers-to-take-effect-on-31-december-2026",
+      "title": "Amendments to Housing Developers Rules enhancing protection for home buyers to take effect on 31 December 2026",
+      "description": "The rules will be amended with effect from 31 December 2026 to require licensed housing developers to provide home buyers with clearer and more comprehensive information on private residential proper…",
+      "published": "2026-11-27T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.singaporelawwatch.sg/Portals/0/Docs/Judgments/2026/2026%20SGHC(I)%2026.pdf",
+      "title": "DYX v DYY and another matter [2026] SGHC(I) 26",
+      "description": "Civil Procedure — Judgments and orders | Decision Date: 24 Nov 2026",
+      "published": "2026-11-27T10:30:00+00:00",
+      "citation": "[2026] SGHC(I) 26"
+    },
+    {
+      "url": "https://www.singaporelawwatch.sg/Portals/0/Docs/Judgments/2026/2026%20SGHCF%2039.pdf",
+      "title": "YMK v YML [2026] SGHCF 39",
+      "description": "Family Law — Matrimonial Assets | Decision Date: 26 Nov 2026",
+      "published": "2026-11-27T10:30:00+00:00",
+      "citation": "[2026] SGHCF 39"
+    },
+    {
+      "url": "https://www.mas.gov.sg/publications/consultations/2026/cp-on-proposed-amendments-to-the-cis-code-to-facilitate-retail-fund-product-innovation",
+      "title": "MAS: Response to Consultation Paper on proposed amendments to the Code on Collective Investment Schemes to Facilitate Retail Fund Product Innovation",
+      "description": "MAS Response Date: 26 November 2026",
+      "published": "2026-11-27T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.mlaw.gov.sg/singapore-closes-sglaw200-with-launch-of-commemorative-publication/",
+      "title": "Singapore Closes SGLaw200 with Launch of Commemorative Publication, “One People, One Nation, One Rule of Law”",
+      "description": "27 November 2026 Posted in Press Releases Singapore Closes SGLaw200 with Launch of Commemorative Publication, \"One People, One Nation, One Rule of Law\" 1.     On 27 November 2026, Singapore closed it…",
+      "published": "2026-11-27T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "http://www.singaporelawwatch.sg/Portals/0/Docs/Judgments/2026/2026%20SGHC(I)%2026.pdf",
+      "title": "DYX v DYY and another matter [2026] SGHC(I) 26",
+      "description": "",
+      "published": "2026-11-27T02:30:00+00:00",
+      "citation": "[2026] SGHC(I) 26"
+    },
+    {
+      "url": "http://www.singaporelawwatch.sg/Portals/0/Docs/Judgments/2026/2026%20SGHCF%2039.pdf",
+      "title": "YMK v YML [2026] SGHCF 39",
+      "description": "",
+      "published": "2026-11-27T02:30:00+00:00",
+      "citation": "[2026] SGHCF 39"
+    },
+    {
+      "url": "https://www.lexology.com/library/detail.aspx?g=a5449155-a4b5-43bc-9f4a-6d29001bf3d3",
+      "title": "Singapore’s Employment Claims Tribunals: Overtime claims - why proper attendance records matter - JHU v JHV [2026] SGECT 2",
+      "description": "",
+      "published": "2026-11-26T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.lexology.com/library/detail.aspx?g=c8d3f80a-6078-4eaf-b097-21b233cd511d",
+      "title": "A refresher on insolvency finance in Asia",
+      "description": "",
+      "published": "2026-11-26T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.lexology.com/library/detail.aspx?g=77970259-e34b-4465-b223-44601dd5ca89",
+      "title": "FinTech Global FS Regulatory Round-up - w/e 20 November 2026",
+      "description": "",
+      "published": "2026-11-25T00:00:00+00:00",
+      "citation": ""
     }
   ]
 }
