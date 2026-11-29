@@ -3,11 +3,6 @@
     "https://blog.nus.edu.sg/lawresearch/feed/": {
       "history": [
         {
-          "ts": "2026-11-22T21:24:54.683+00:00",
-          "entry_count": 9,
-          "structural_sha": "78ec8f94a678bbe0"
-        },
-        {
           "ts": "2026-11-24T02:41:14.854+00:00",
           "entry_count": 9,
           "structural_sha": "78ec8f94a678bbe0"
@@ -36,9 +31,14 @@
           "ts": "2026-11-28T22:18:37.432+00:00",
           "entry_count": 9,
           "structural_sha": "78ec8f94a678bbe0"
+        },
+        {
+          "ts": "2026-11-29T22:22:46.841+00:00",
+          "entry_count": 9,
+          "structural_sha": "78ec8f94a678bbe0"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:37.432+00:00",
+      "last_success_iso": "2026-11-29T22:22:46.841+00:00",
       "current_fingerprint": {
         "format": "xml",
         "root_tag": "rss",
@@ -66,11 +66,6 @@
     },
     "https://lawgazette.com.sg/feed/": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:54.095+00:00",
-          "entry_count": 10,
-          "structural_sha": "78ec8f94a678bbe0"
-        },
         {
           "ts": "2026-11-24T02:41:14.503+00:00",
           "entry_count": 10,
@@ -100,9 +95,14 @@
           "ts": "2026-11-28T22:18:36.767+00:00",
           "entry_count": 10,
           "structural_sha": "78ec8f94a678bbe0"
+        },
+        {
+          "ts": "2026-11-29T22:22:47+00:00",
+          "entry_count": 10,
+          "structural_sha": "78ec8f94a678bbe0"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:36.767+00:00",
+      "last_success_iso": "2026-11-29T22:22:47+00:00",
       "current_fingerprint": {
         "format": "xml",
         "root_tag": "rss",
@@ -122,19 +122,14 @@
         ],
         "first_entry_attrs": [],
         "entry_count": 10,
-        "body_sha256": "effcb453077e49484c299bad1542a8331d19db227a1f2507f35715e71fed17cb",
+        "body_sha256": "02e3c8b4f7fdde651837c26a741ea17f3c722396327be69ece7e33e9bf6a36e1",
         "encoding": "utf-8",
         "content_type": "application/rss+xml",
-        "size_bytes": 463187
+        "size_bytes": 462230
       }
     },
     "https://singaporeinternationalarbitration.wordpress.com/feed/": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:53.989+00:00",
-          "entry_count": 10,
-          "structural_sha": "a67add66c9e9ca56"
-        },
         {
           "ts": "2026-11-24T02:41:14.396+00:00",
           "entry_count": 10,
@@ -164,9 +159,14 @@
           "ts": "2026-11-28T22:18:36.662+00:00",
           "entry_count": 10,
           "structural_sha": "a67add66c9e9ca56"
+        },
+        {
+          "ts": "2026-11-29T22:22:46.133+00:00",
+          "entry_count": 10,
+          "structural_sha": "a67add66c9e9ca56"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:36.662+00:00",
+      "last_success_iso": "2026-11-29T22:22:46.133+00:00",
       "current_fingerprint": {
         "format": "xml",
         "root_tag": "rss",
@@ -198,11 +198,6 @@
     "https://www.mlaw.gov.sg/feed.xml": {
       "history": [
         {
-          "ts": "2026-11-22T21:24:53.770+00:00",
-          "entry_count": 10,
-          "structural_sha": "a4a24201ab4ec4f9"
-        },
-        {
           "ts": "2026-11-24T02:41:14.190+00:00",
           "entry_count": 10,
           "structural_sha": "a4a24201ab4ec4f9"
@@ -231,9 +226,14 @@
           "ts": "2026-11-28T22:18:36.631+00:00",
           "entry_count": 10,
           "structural_sha": "a4a24201ab4ec4f9"
+        },
+        {
+          "ts": "2026-11-29T22:22:46.046+00:00",
+          "entry_count": 10,
+          "structural_sha": "a4a24201ab4ec4f9"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:36.631+00:00",
+      "last_success_iso": "2026-11-29T22:22:46.046+00:00",
       "current_fingerprint": {
         "format": "xml",
         "root_tag": "feed",
@@ -253,19 +253,14 @@
         ],
         "first_entry_attrs": [],
         "entry_count": 10,
-        "body_sha256": "8cedf5152bdb07150776aa6b424de243b2c714a3a6d6630b9bdc2d5001071ebb",
+        "body_sha256": "43b900ad9ad539e699bb1b5a1c94986895bb95df7652efa42f56cfb7395d55c0",
         "encoding": "utf-8",
         "content_type": "text/xml",
-        "size_bytes": 95812
+        "size_bytes": 111693
       }
     },
     "https://www.singaporelawwatch.sg/Portals/0/RSS/Commentaries.xml": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:53.923+00:00",
-          "entry_count": 138,
-          "structural_sha": "9f567f1678e04caf"
-        },
         {
           "ts": "2026-11-24T02:41:14.316+00:00",
           "entry_count": 134,
@@ -295,9 +290,14 @@
           "ts": "2026-11-28T22:18:36.450+00:00",
           "entry_count": 136,
           "structural_sha": "9f567f1678e04caf"
+        },
+        {
+          "ts": "2026-11-29T22:22:45.889+00:00",
+          "entry_count": 136,
+          "structural_sha": "9f567f1678e04caf"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:36.450+00:00",
+      "last_success_iso": "2026-11-29T22:22:45.889+00:00",
       "current_fingerprint": {
         "format": "xml",
         "root_tag": "rss",
@@ -324,11 +324,6 @@
     },
     "https://www.singaporelawwatch.sg/Portals/0/RSS/Headlines.xml": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:53.952+00:00",
-          "entry_count": 124,
-          "structural_sha": "9f567f1678e04caf"
-        },
         {
           "ts": "2026-11-24T02:41:14.091+00:00",
           "entry_count": 110,
@@ -358,9 +353,14 @@
           "ts": "2026-11-28T22:18:36.496+00:00",
           "entry_count": 115,
           "structural_sha": "9f567f1678e04caf"
+        },
+        {
+          "ts": "2026-11-29T22:22:45.932+00:00",
+          "entry_count": 115,
+          "structural_sha": "9f567f1678e04caf"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:36.496+00:00",
+      "last_success_iso": "2026-11-29T22:22:45.932+00:00",
       "current_fingerprint": {
         "format": "xml",
         "root_tag": "rss",
@@ -387,11 +387,6 @@
     },
     "https://www.singaporelawwatch.sg/Portals/0/RSS/Judgments.xml": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:53.691+00:00",
-          "entry_count": 120,
-          "structural_sha": "9f567f1678e04caf"
-        },
         {
           "ts": "2026-11-24T02:41:14.110+00:00",
           "entry_count": 118,
@@ -421,9 +416,14 @@
           "ts": "2026-11-28T22:18:36.467+00:00",
           "entry_count": 118,
           "structural_sha": "9f567f1678e04caf"
+        },
+        {
+          "ts": "2026-11-29T22:22:46.083+00:00",
+          "entry_count": 118,
+          "structural_sha": "9f567f1678e04caf"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:36.467+00:00",
+      "last_success_iso": "2026-11-29T22:22:46.083+00:00",
       "current_fingerprint": {
         "format": "xml",
         "root_tag": "rss",
@@ -512,11 +512,6 @@
     "https://www.singaporelawwatch.sg/Portals/0/RSS/SuperFeed.xml": {
       "history": [
         {
-          "ts": "2026-11-22T21:24:53.655+00:00",
-          "entry_count": 8,
-          "structural_sha": "9f567f1678e04caf"
-        },
-        {
           "ts": "2026-11-24T02:41:14.062+00:00",
           "entry_count": 16,
           "structural_sha": "9f567f1678e04caf"
@@ -545,9 +540,14 @@
           "ts": "2026-11-28T22:18:36.404+00:00",
           "entry_count": 11,
           "structural_sha": "9f567f1678e04caf"
+        },
+        {
+          "ts": "2026-11-29T22:22:45.897+00:00",
+          "entry_count": 11,
+          "structural_sha": "9f567f1678e04caf"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:36.404+00:00",
+      "last_success_iso": "2026-11-29T22:22:45.897+00:00",
       "current_fingerprint": {
         "format": "xml",
         "root_tag": "rss",
@@ -574,11 +574,6 @@
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/commentaries": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:54.930+00:00",
-          "entry_count": 10,
-          "structural_sha": "bd6cd2ca86d26e4d"
-        },
         {
           "ts": "2026-11-24T02:41:14.991+00:00",
           "entry_count": 10,
@@ -608,9 +603,14 @@
           "ts": "2026-11-28T22:18:37.625+00:00",
           "entry_count": 10,
           "structural_sha": "bd6cd2ca86d26e4d"
+        },
+        {
+          "ts": "2026-11-29T22:22:47.130+00:00",
+          "entry_count": 10,
+          "structural_sha": "bd6cd2ca86d26e4d"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:37.625+00:00",
+      "last_success_iso": "2026-11-29T22:22:47.130+00:00",
       "current_fingerprint": {
         "format": "xml",
         "root_tag": "rss",
@@ -629,7 +629,7 @@
         ],
         "first_entry_attrs": [],
         "entry_count": 10,
-        "body_sha256": "67375855ccdbc3d17ef079bd0b0f0558e45276106642338060c8cbba85c7161e",
+        "body_sha256": "4175177ea6993fad443249220a99da604d783f3a1e702fc7fd1a128cfd4d1a30",
         "encoding": "utf-8",
         "content_type": "application/xml",
         "size_bytes": 6708
@@ -637,11 +637,6 @@
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/continuing-legal-education": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:55.051+00:00",
-          "entry_count": 10,
-          "structural_sha": "2a223ec51570e3b6"
-        },
         {
           "ts": "2026-11-24T02:41:15.373+00:00",
           "entry_count": 10,
@@ -671,9 +666,14 @@
           "ts": "2026-11-28T22:18:37.787+00:00",
           "entry_count": 10,
           "structural_sha": "2a223ec51570e3b6"
+        },
+        {
+          "ts": "2026-11-29T22:22:47.466+00:00",
+          "entry_count": 10,
+          "structural_sha": "2a223ec51570e3b6"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:37.787+00:00",
+      "last_success_iso": "2026-11-29T22:22:47.466+00:00",
       "current_fingerprint": {
         "format": "xml",
         "root_tag": "rss",
@@ -694,7 +694,7 @@
         ],
         "first_entry_attrs": [],
         "entry_count": 10,
-        "body_sha256": "7ac48c69968af7db97c3d30d7634839259fe82df9b5046eaecac2599b6e73755",
+        "body_sha256": "843790bcbbf70fb66cee62e9b3ac39f5fa74923b12646822cbf71aefa49b3b22",
         "encoding": "utf-8",
         "content_type": "application/xml",
         "size_bytes": 7210
@@ -702,11 +702,6 @@
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/judgments-1": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:54.585+00:00",
-          "entry_count": 10,
-          "structural_sha": "bd6cd2ca86d26e4d"
-        },
         {
           "ts": "2026-11-24T02:41:14.978+00:00",
           "entry_count": 10,
@@ -736,9 +731,14 @@
           "ts": "2026-11-28T22:18:37.301+00:00",
           "entry_count": 10,
           "structural_sha": "bd6cd2ca86d26e4d"
+        },
+        {
+          "ts": "2026-11-29T22:22:46.784+00:00",
+          "entry_count": 10,
+          "structural_sha": "bd6cd2ca86d26e4d"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:37.301+00:00",
+      "last_success_iso": "2026-11-29T22:22:46.784+00:00",
       "current_fingerprint": {
         "format": "xml",
         "root_tag": "rss",
@@ -757,7 +757,7 @@
         ],
         "first_entry_attrs": [],
         "entry_count": 10,
-        "body_sha256": "525aa00db9ee826d7c3e740e31e962946633e05d4cf33dcc3c878a703d31d4bb",
+        "body_sha256": "eb1417e8222ccef6153bd77ef907cd707d2f0c14a7c240838970739ab0799edf",
         "encoding": "utf-8",
         "content_type": "application/xml",
         "size_bytes": 5845
@@ -765,11 +765,6 @@
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/notices-and-directions": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:54.515+00:00",
-          "entry_count": 10,
-          "structural_sha": "bd6cd2ca86d26e4d"
-        },
         {
           "ts": "2026-11-24T02:41:14.741+00:00",
           "entry_count": 10,
@@ -799,9 +794,14 @@
           "ts": "2026-11-28T22:18:37.333+00:00",
           "entry_count": 10,
           "structural_sha": "bd6cd2ca86d26e4d"
+        },
+        {
+          "ts": "2026-11-29T22:22:47.074+00:00",
+          "entry_count": 10,
+          "structural_sha": "bd6cd2ca86d26e4d"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:37.333+00:00",
+      "last_success_iso": "2026-11-29T22:22:47.074+00:00",
       "current_fingerprint": {
         "format": "xml",
         "root_tag": "rss",
@@ -820,7 +820,7 @@
         ],
         "first_entry_attrs": [],
         "entry_count": 10,
-        "body_sha256": "73c867a8a5b9c91b5803a62ff0aafe4f7981f5d87041745bf70abc20092d85a5",
+        "body_sha256": "b2a1e5bd8c3d54d0dfebb0c0630c6984dccef1474a43f9100e45248848acfc5c",
         "encoding": "utf-8",
         "content_type": "application/xml",
         "size_bytes": 6398
@@ -828,11 +828,6 @@
     },
     "https://smulexicon.com/feed/": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:53.985+00:00",
-          "entry_count": 10,
-          "structural_sha": "6804b41562dd936f"
-        },
         {
           "ts": "2026-11-24T02:41:14.327+00:00",
           "entry_count": 10,
@@ -862,9 +857,14 @@
           "ts": "2026-11-28T22:18:36.599+00:00",
           "entry_count": 10,
           "structural_sha": "6804b41562dd936f"
+        },
+        {
+          "ts": "2026-11-29T22:22:46.148+00:00",
+          "entry_count": 10,
+          "structural_sha": "6804b41562dd936f"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:36.599+00:00",
+      "last_success_iso": "2026-11-29T22:22:46.148+00:00",
       "current_fingerprint": {
         "format": "xml",
         "root_tag": "rss",
@@ -894,11 +894,6 @@
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Advocacy-and-Procedure": {
       "history": [
         {
-          "ts": "2026-11-22T21:24:55.560+00:00",
-          "entry_count": 79,
-          "structural_sha": "66ba42355d66e7ed"
-        },
-        {
           "ts": "2026-11-24T02:41:15.806+00:00",
           "entry_count": 79,
           "structural_sha": "66ba42355d66e7ed"
@@ -927,9 +922,14 @@
           "ts": "2026-11-28T22:18:38.160+00:00",
           "entry_count": 79,
           "structural_sha": "66ba42355d66e7ed"
+        },
+        {
+          "ts": "2026-11-29T22:22:47.731+00:00",
+          "entry_count": 79,
+          "structural_sha": "66ba42355d66e7ed"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:38.160+00:00",
+      "last_success_iso": "2026-11-29T22:22:47.731+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -946,7 +946,7 @@
           "sal-link",
           "visible-xs"
         ],
-        "body_sha256": "d3ba280a0901aa66e55d5a4998356a030c32197b26c534aaccd6316bb25c8afb",
+        "body_sha256": "e1eefa5dfd6386c6a4c9fa8dbb6a09dadd95ea26188832f05535f2ca61f10a98",
         "encoding": "utf-8",
         "content_type": "text/html",
         "size_bytes": 77570
@@ -954,11 +954,6 @@
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Construction-and-Infrastructure": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:56.538+00:00",
-          "entry_count": 80,
-          "structural_sha": "66ba42355d66e7ed"
-        },
         {
           "ts": "2026-11-24T02:41:15.862+00:00",
           "entry_count": 80,
@@ -988,9 +983,14 @@
           "ts": "2026-11-28T22:18:38.515+00:00",
           "entry_count": 80,
           "structural_sha": "66ba42355d66e7ed"
+        },
+        {
+          "ts": "2026-11-29T22:22:47.998+00:00",
+          "entry_count": 80,
+          "structural_sha": "66ba42355d66e7ed"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:38.515+00:00",
+      "last_success_iso": "2026-11-29T22:22:47.998+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -1007,7 +1007,7 @@
           "sal-link",
           "visible-xs"
         ],
-        "body_sha256": "e3c55a98c3e88382de63bff325c957eb09e9ad505c1c8822168eb8edd910e9e7",
+        "body_sha256": "7a18a152c5c86318307e88f98bbf368792b42bdc525f71571e91066c07d207ad",
         "encoding": "utf-8",
         "content_type": "text/html",
         "size_bytes": 81286
@@ -1015,11 +1015,6 @@
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Corporate": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:55.631+00:00",
-          "entry_count": 77,
-          "structural_sha": "66ba42355d66e7ed"
-        },
         {
           "ts": "2026-11-24T02:41:16.331+00:00",
           "entry_count": 77,
@@ -1049,9 +1044,14 @@
           "ts": "2026-11-28T22:18:38.422+00:00",
           "entry_count": 77,
           "structural_sha": "66ba42355d66e7ed"
+        },
+        {
+          "ts": "2026-11-29T22:22:48.306+00:00",
+          "entry_count": 77,
+          "structural_sha": "66ba42355d66e7ed"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:38.422+00:00",
+      "last_success_iso": "2026-11-29T22:22:48.306+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -1068,7 +1068,7 @@
           "sal-link",
           "visible-xs"
         ],
-        "body_sha256": "683181201425805858e094d66b704290cb8dc58e0bdc52b7f65ad75acbcf3040",
+        "body_sha256": "19d90474db67ec609d9d4f2ac81518cf3601f60cf5dab053be173b4d2f573a78",
         "encoding": "utf-8",
         "content_type": "text/html",
         "size_bytes": 77181
@@ -1076,11 +1076,6 @@
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Crime": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:56.194+00:00",
-          "entry_count": 79,
-          "structural_sha": "66ba42355d66e7ed"
-        },
         {
           "ts": "2026-11-24T02:41:16.470+00:00",
           "entry_count": 79,
@@ -1110,9 +1105,14 @@
           "ts": "2026-11-28T22:18:38.615+00:00",
           "entry_count": 79,
           "structural_sha": "66ba42355d66e7ed"
+        },
+        {
+          "ts": "2026-11-29T22:22:48.241+00:00",
+          "entry_count": 79,
+          "structural_sha": "66ba42355d66e7ed"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:38.615+00:00",
+      "last_success_iso": "2026-11-29T22:22:48.241+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -1129,7 +1129,7 @@
           "sal-link",
           "visible-xs"
         ],
-        "body_sha256": "76076d367fb2f9f9e820944d0c4d1a06de9dfa92dcebeb05955bb3b476118663",
+        "body_sha256": "fa5d3e0bf638fa2d75b229aec7deb1897ed6e4656dbd83d944dad27734f403a7",
         "encoding": "utf-8",
         "content_type": "text/html",
         "size_bytes": 79183
@@ -1137,11 +1137,6 @@
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Employment-Law": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:57.010+00:00",
-          "entry_count": 78,
-          "structural_sha": "66ba42355d66e7ed"
-        },
         {
           "ts": "2026-11-24T02:41:16.395+00:00",
           "entry_count": 78,
@@ -1171,9 +1166,14 @@
           "ts": "2026-11-28T22:18:38.913+00:00",
           "entry_count": 78,
           "structural_sha": "66ba42355d66e7ed"
+        },
+        {
+          "ts": "2026-11-29T22:22:48.442+00:00",
+          "entry_count": 78,
+          "structural_sha": "66ba42355d66e7ed"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:38.913+00:00",
+      "last_success_iso": "2026-11-29T22:22:48.442+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -1190,7 +1190,7 @@
           "sal-link",
           "visible-xs"
         ],
-        "body_sha256": "a11aa544e7d3dea59ff7169967756a5585153ba994e5994b55b4550b0dbd229a",
+        "body_sha256": "e7d1e66feff13367df1a36b18adb83e45ea9968c6edba3cd392b0c5cf9603f05",
         "encoding": "utf-8",
         "content_type": "text/html",
         "size_bytes": 81301
@@ -1198,11 +1198,6 @@
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Family-and-Personal-Law": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:56.638+00:00",
-          "entry_count": 80,
-          "structural_sha": "66ba42355d66e7ed"
-        },
         {
           "ts": "2026-11-24T02:41:16.741+00:00",
           "entry_count": 80,
@@ -1232,9 +1227,14 @@
           "ts": "2026-11-28T22:18:39.028+00:00",
           "entry_count": 80,
           "structural_sha": "66ba42355d66e7ed"
+        },
+        {
+          "ts": "2026-11-29T22:22:48.746+00:00",
+          "entry_count": 80,
+          "structural_sha": "66ba42355d66e7ed"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:39.028+00:00",
+      "last_success_iso": "2026-11-29T22:22:48.746+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -1251,7 +1251,7 @@
           "sal-link",
           "visible-xs"
         ],
-        "body_sha256": "0aceca10f62b21f988a2e0851b7daf32fd7b22ec3a90db13e84e5cf31522a772",
+        "body_sha256": "843a325c52cff0ce60eb1f0bf4f86ff0eac5144a079ca2db2ce8a0e009627c84",
         "encoding": "utf-8",
         "content_type": "text/html",
         "size_bytes": 79077
@@ -1259,11 +1259,6 @@
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Technology": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:56.997+00:00",
-          "entry_count": 79,
-          "structural_sha": "66ba42355d66e7ed"
-        },
         {
           "ts": "2026-11-24T02:41:16.824+00:00",
           "entry_count": 79,
@@ -1293,9 +1288,14 @@
           "ts": "2026-11-28T22:18:39.083+00:00",
           "entry_count": 79,
           "structural_sha": "66ba42355d66e7ed"
+        },
+        {
+          "ts": "2026-11-29T22:22:48.800+00:00",
+          "entry_count": 79,
+          "structural_sha": "66ba42355d66e7ed"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:39.083+00:00",
+      "last_success_iso": "2026-11-29T22:22:48.800+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -1312,7 +1312,7 @@
           "sal-link",
           "visible-xs"
         ],
-        "body_sha256": "5efc454cfab594c680e286ade6dfc0ddb122424012498d9fe9fca1ec4bcf39a0",
+        "body_sha256": "935ba80f348f183f2c9245ce43b8f4ca3371bbd6074f9bc8e27da187453d06b0",
         "encoding": "utf-8",
         "content_type": "text/html",
         "size_bytes": 76660
@@ -1320,11 +1320,6 @@
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Insolvency-and-Restructuring": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:57.200+00:00",
-          "entry_count": 80,
-          "structural_sha": "66ba42355d66e7ed"
-        },
         {
           "ts": "2026-11-24T02:41:17.023+00:00",
           "entry_count": 80,
@@ -1354,9 +1349,14 @@
           "ts": "2026-11-28T22:18:39.458+00:00",
           "entry_count": 80,
           "structural_sha": "66ba42355d66e7ed"
+        },
+        {
+          "ts": "2026-11-29T22:22:48.936+00:00",
+          "entry_count": 80,
+          "structural_sha": "66ba42355d66e7ed"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:39.458+00:00",
+      "last_success_iso": "2026-11-29T22:22:48.936+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -1373,7 +1373,7 @@
           "sal-link",
           "visible-xs"
         ],
-        "body_sha256": "f3be0bcc19009a48281245aeace7863b9d461c5e402c544da0fe9808cd42d97b",
+        "body_sha256": "b7bd59d6897e54b99c9d358de22f03c63fb0ce78ed7b7d50a7ece2a194879f90",
         "encoding": "utf-8",
         "content_type": "text/html",
         "size_bytes": 82238
@@ -1381,11 +1381,6 @@
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Transportation": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:57.478+00:00",
-          "entry_count": 79,
-          "structural_sha": "66ba42355d66e7ed"
-        },
         {
           "ts": "2026-11-24T02:41:17.245+00:00",
           "entry_count": 79,
@@ -1415,9 +1410,14 @@
           "ts": "2026-11-28T22:18:39.704+00:00",
           "entry_count": 79,
           "structural_sha": "66ba42355d66e7ed"
+        },
+        {
+          "ts": "2026-11-29T22:22:49.298+00:00",
+          "entry_count": 79,
+          "structural_sha": "66ba42355d66e7ed"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:39.704+00:00",
+      "last_success_iso": "2026-11-29T22:22:49.298+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -1434,7 +1434,7 @@
           "sal-link",
           "visible-xs"
         ],
-        "body_sha256": "b66a82cb64808b8753070d9dffa3acc65d0fc2bc4d872c4a648a2f48730772a7",
+        "body_sha256": "3328185538572a2f874a18e27de681940ae049e36a66fb779ad0657580ff19ba",
         "encoding": "utf-8",
         "content_type": "text/html",
         "size_bytes": 82673
@@ -1442,11 +1442,6 @@
     },
     "https://journalsonline.academypublishing.org.sg/Journals/Singapore-Academy-of-Law-Journal/Current-Issue": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:57.496+00:00",
-          "entry_count": 76,
-          "structural_sha": "ad6ff892c0dfed3a"
-        },
         {
           "ts": "2026-11-24T02:41:17.310+00:00",
           "entry_count": 76,
@@ -1476,9 +1471,14 @@
           "ts": "2026-11-28T22:18:39.558+00:00",
           "entry_count": 76,
           "structural_sha": "ad6ff892c0dfed3a"
+        },
+        {
+          "ts": "2026-11-29T22:22:49.332+00:00",
+          "entry_count": 76,
+          "structural_sha": "ad6ff892c0dfed3a"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:39.558+00:00",
+      "last_success_iso": "2026-11-29T22:22:49.332+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -1494,7 +1494,7 @@
           "sal-link",
           "visible-xs"
         ],
-        "body_sha256": "df4b3fb61beb30d67be3241a6543da56ebcc431aae56b739b0169cdfdd65b250",
+        "body_sha256": "cc04c2c61589d11ad199730ed2ea3dac74e48d31601db7e728fafc54410464c6",
         "encoding": "utf-8",
         "content_type": "text/html",
         "size_bytes": 75424
@@ -1502,11 +1502,6 @@
     },
     "https://www.elitigation.sg/gd": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:57.514+00:00",
-          "entry_count": 82,
-          "structural_sha": "554659896daa3b9b"
-        },
         {
           "ts": "2026-11-24T02:41:18.774+00:00",
           "entry_count": 78,
@@ -1536,9 +1531,14 @@
           "ts": "2026-11-28T22:18:39.855+00:00",
           "entry_count": 80,
           "structural_sha": "554659896daa3b9b"
+        },
+        {
+          "ts": "2026-11-29T22:22:49.316+00:00",
+          "entry_count": 80,
+          "structural_sha": "554659896daa3b9b"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:39.855+00:00",
+      "last_success_iso": "2026-11-29T22:22:49.316+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -1563,11 +1563,6 @@
     },
     "https://www.ccs.gov.sg/case-register/public-register/agreements-and-collaborations/": {
       "history": [
-        {
-          "ts": "2026-11-22T21:24:59.239+00:00",
-          "entry_count": 50,
-          "structural_sha": "b0b9316860a5b75f"
-        },
         {
           "ts": "2026-11-24T02:41:18.830+00:00",
           "entry_count": 50,
@@ -1597,9 +1592,14 @@
           "ts": "2026-11-28T22:18:41.372+00:00",
           "entry_count": 50,
           "structural_sha": "b0b9316860a5b75f"
+        },
+        {
+          "ts": "2026-11-29T22:22:50.207+00:00",
+          "entry_count": 50,
+          "structural_sha": "b0b9316860a5b75f"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:41.372+00:00",
+      "last_success_iso": "2026-11-29T22:22:50.207+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -1668,11 +1668,6 @@
     "https://www.ccs.gov.sg/case-register/public-register/dominance-and-conduct/": {
       "history": [
         {
-          "ts": "2026-11-22T21:24:59.260+00:00",
-          "entry_count": 47,
-          "structural_sha": "b0b9316860a5b75f"
-        },
-        {
           "ts": "2026-11-24T02:41:18.363+00:00",
           "entry_count": 47,
           "structural_sha": "b0b9316860a5b75f"
@@ -1701,9 +1696,14 @@
           "ts": "2026-11-28T22:18:41.339+00:00",
           "entry_count": 47,
           "structural_sha": "b0b9316860a5b75f"
+        },
+        {
+          "ts": "2026-11-29T22:22:50.231+00:00",
+          "entry_count": 47,
+          "structural_sha": "b0b9316860a5b75f"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:41.339+00:00",
+      "last_success_iso": "2026-11-29T22:22:50.231+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -1772,11 +1772,6 @@
     "https://www.ccs.gov.sg/case-register/public-register/mergers-and-acquisitions/": {
       "history": [
         {
-          "ts": "2026-11-22T21:24:58.347+00:00",
-          "entry_count": 50,
-          "structural_sha": "b0b9316860a5b75f"
-        },
-        {
           "ts": "2026-11-24T02:41:19.720+00:00",
           "entry_count": 50,
           "structural_sha": "b0b9316860a5b75f"
@@ -1805,9 +1800,14 @@
           "ts": "2026-11-28T22:18:40.619+00:00",
           "entry_count": 50,
           "structural_sha": "b0b9316860a5b75f"
+        },
+        {
+          "ts": "2026-11-29T22:22:51.049+00:00",
+          "entry_count": 50,
+          "structural_sha": "b0b9316860a5b75f"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:40.619+00:00",
+      "last_success_iso": "2026-11-29T22:22:51.049+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -1876,11 +1876,6 @@
     "https://www.ccs.gov.sg/case-register/public-register/consumer-protection--fair-trading-/": {
       "history": [
         {
-          "ts": "2026-11-22T21:24:59.986+00:00",
-          "entry_count": 50,
-          "structural_sha": "b0b9316860a5b75f"
-        },
-        {
           "ts": "2026-11-24T02:41:20.102+00:00",
           "entry_count": 50,
           "structural_sha": "b0b9316860a5b75f"
@@ -1909,9 +1904,14 @@
           "ts": "2026-11-28T22:18:42.299+00:00",
           "entry_count": 50,
           "structural_sha": "b0b9316860a5b75f"
+        },
+        {
+          "ts": "2026-11-29T22:22:50.509+00:00",
+          "entry_count": 50,
+          "structural_sha": "b0b9316860a5b75f"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:42.299+00:00",
+      "last_success_iso": "2026-11-29T22:22:50.509+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -1980,11 +1980,6 @@
     "https://www.ccs.gov.sg/case-register/public-register/commitments-and-remedies/": {
       "history": [
         {
-          "ts": "2026-11-22T21:25:00.892+00:00",
-          "entry_count": 50,
-          "structural_sha": "b0b9316860a5b75f"
-        },
-        {
           "ts": "2026-11-24T02:41:19.435+00:00",
           "entry_count": 50,
           "structural_sha": "b0b9316860a5b75f"
@@ -2013,9 +2008,14 @@
           "ts": "2026-11-28T22:18:43.005+00:00",
           "entry_count": 50,
           "structural_sha": "b0b9316860a5b75f"
+        },
+        {
+          "ts": "2026-11-29T22:22:50.585+00:00",
+          "entry_count": 50,
+          "structural_sha": "b0b9316860a5b75f"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:43.005+00:00",
+      "last_success_iso": "2026-11-29T22:22:50.585+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -2084,11 +2084,6 @@
     "https://www.ccs.gov.sg/case-register/public-register/government-advisories/": {
       "history": [
         {
-          "ts": "2026-11-22T21:25:00.929+00:00",
-          "entry_count": 50,
-          "structural_sha": "b0b9316860a5b75f"
-        },
-        {
           "ts": "2026-11-24T02:41:20.788+00:00",
           "entry_count": 50,
           "structural_sha": "b0b9316860a5b75f"
@@ -2117,9 +2112,14 @@
           "ts": "2026-11-28T22:18:43.040+00:00",
           "entry_count": 50,
           "structural_sha": "b0b9316860a5b75f"
+        },
+        {
+          "ts": "2026-11-29T22:22:51.221+00:00",
+          "entry_count": 50,
+          "structural_sha": "b0b9316860a5b75f"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:43.040+00:00",
+      "last_success_iso": "2026-11-29T22:22:51.221+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -2188,11 +2188,6 @@
     "https://www.ccs.gov.sg/case-register/public-register/market-studies/": {
       "history": [
         {
-          "ts": "2026-11-22T21:25:01.612+00:00",
-          "entry_count": 50,
-          "structural_sha": "b0b9316860a5b75f"
-        },
-        {
           "ts": "2026-11-24T02:41:21.013+00:00",
           "entry_count": 50,
           "structural_sha": "b0b9316860a5b75f"
@@ -2221,9 +2216,14 @@
           "ts": "2026-11-28T22:18:43.972+00:00",
           "entry_count": 50,
           "structural_sha": "b0b9316860a5b75f"
+        },
+        {
+          "ts": "2026-11-29T22:22:52.259+00:00",
+          "entry_count": 50,
+          "structural_sha": "b0b9316860a5b75f"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:43.972+00:00",
+      "last_success_iso": "2026-11-29T22:22:52.259+00:00",
       "current_fingerprint": {
         "format": "html",
         "top_tags": [
@@ -2292,11 +2292,6 @@
     "https://www.lexology.com/email/rss.aspx?tagType=5&tagRef=155&tagTitle=%20Singapore&extrajr=&extrawr=": {
       "history": [
         {
-          "ts": "2026-11-22T21:24:55.192+00:00",
-          "entry_count": 30,
-          "structural_sha": "1c2b477f697793af"
-        },
-        {
           "ts": "2026-11-24T02:41:15.759+00:00",
           "entry_count": 30,
           "structural_sha": "1c2b477f697793af"
@@ -2325,9 +2320,14 @@
           "ts": "2026-11-28T22:18:37.889+00:00",
           "entry_count": 30,
           "structural_sha": "1c2b477f697793af"
+        },
+        {
+          "ts": "2026-11-29T22:22:47.614+00:00",
+          "entry_count": 30,
+          "structural_sha": "1c2b477f697793af"
         }
       ],
-      "last_success_iso": "2026-11-28T22:18:37.889+00:00",
+      "last_success_iso": "2026-11-29T22:22:47.614+00:00",
       "current_fingerprint": {
         "format": "xml",
         "root_tag": "rss",
