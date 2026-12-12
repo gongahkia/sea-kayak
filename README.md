@@ -86,7 +86,9 @@ Tap the water to make ripples that gently push passing kayaks. Where ripples mee
 
 ## Architecture
 
-![](./asset/reference/architecture/architecture.png)
+![Sea Kayak checks legal sources at midnight in Singapore through GitHub Actions. The browser chooses a daily article from GitHub or a backup on Vercel. Kayakers preview stories against an ocean that reflects Singapore weather from Open-Meteo.](./asset/reference/architecture/architecture.png)
+
+[Editable Excalidraw diagram](./asset/reference/architecture/architecture.excalidraw)
 
 ## Issues
 
