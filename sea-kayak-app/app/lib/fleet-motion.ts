@@ -179,6 +179,7 @@ type Navigation = {
   time: number
   trip: Approach | null
   held?: string | null
+  currentAt?: (x: number, y: number) => { x: number, y: number }
 }
 
 // project the hull and paddle reach onto the direction of contact
@@ -203,6 +204,11 @@ export function stepFleet(bodies: FleetBody[], elapsed: number, width: number, h
     if (body.id === navigation?.held) continue
     if (navigation && dt > 0) {
       cruise(body, navigation.fleet[i], width, height, navigation.time, dt)
+      const drift = navigation.currentAt?.(body.x, body.y)
+      if (drift) {
+        body.vx += drift.x
+        body.vy += drift.y
+      }
     }
     if (body.y < upperWater) body.vy = Math.abs(body.vy)
     const speed = Math.hypot(body.vx, body.vy)

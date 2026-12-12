@@ -5,6 +5,7 @@ import { createFleet, createKayakMask, drawKayaker } from "../lib/kayaks"
 import { approach, arrangeFleet, createFleetBodies, fleetLayout, getFleetClipBottom, resizeFleetBodies, stepFleet, type Approach, type FleetBody } from "../lib/fleet-motion"
 import type { RouteItem } from "../lib/sources"
 import { keepOnWater } from "../lib/reading"
+import { createRippleLayer } from "../lib/ripples"
 
 type WeatherCategory = "clear" | "cloudy" | "rain" | "storm"
 
@@ -158,6 +159,7 @@ export default function WaveBackground({ sgtHour, weatherCategory, stories, curr
     if (!ctx) return
 
     const kayakMask = createKayakMask()
+    let tapRipples: ReturnType<typeof createRippleLayer> = null
     let animId: number
     let time = 0
     const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)")
@@ -172,6 +174,7 @@ export default function WaveBackground({ sgtHour, weatherCategory, stories, curr
 
     const resize = () => {
       const { innerWidth: width, innerHeight: height } = window
+      tapRipples = null
       setLayout(fleetLayout(width, height))
       const dpr = window.devicePixelRatio || 1
       canvas.width = window.innerWidth * dpr
@@ -180,7 +183,14 @@ export default function WaveBackground({ sgtHour, weatherCategory, stories, curr
       canvas.style.height = `${window.innerHeight}px`
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
     }
+    const splash = (event: MouseEvent) => {
+      const now = performance.now()
+      const { clientX: x, clientY: y } = event
+      tapRipples ??= createRippleLayer(window.innerWidth, window.innerHeight)
+      tapRipples?.tap(x, y, now)
+    }
     resize()
+    canvas.addEventListener("click", splash)
     window.addEventListener("resize", resize)
 
     const CREST_COUNT = 120
@@ -338,8 +348,9 @@ export default function WaveBackground({ sgtHour, weatherCategory, stories, curr
         trip.elapsed = motionQuery.matches ? trip.duration : Math.max(0, (timestamp - started.current) / 1000 - dt)
       } else trip = null
       const arrived = trip?.arrived
+      const waves = tapRipples?.update(timestamp, motionQuery.matches) ? tapRipples : null
       stepFleet(bodies, dt, w, h, {
-        fleet: currentFleet, time, trip, held: hovered.current ?? focused.current,
+        fleet: currentFleet, time, trip, held: hovered.current ?? focused.current, currentAt: waves?.currentAt,
       })
       if (trip?.arrived && !arrived) onArrival(trip.id)
       const shoreTop = shorelineRef.current?.getBoundingClientRect().top ?? Infinity
@@ -351,8 +362,9 @@ export default function WaveBackground({ sgtHour, weatherCategory, stories, curr
         ctx.beginPath()
         ctx.rect(0, 0, w, waterBottom)
         ctx.clip()
+        waves?.draw(ctx, isNightish)
         const rect = bubble ?? controlsRef.current?.getBoundingClientRect()
-        const updateHits = changed || timestamp - lastHitUpdate > 60
+        const updateHits = changed || timestamp - lastHitUpdate > (waves ? 30 : 60)
         if (updateHits) lastHitUpdate = timestamp
         currentFleet.forEach((kayak, index) => {
           const body = bodies[index]
@@ -400,6 +412,7 @@ export default function WaveBackground({ sgtHour, weatherCategory, stories, curr
     animId = requestAnimationFrame(draw)
 
     return () => {
+      canvas.removeEventListener("click", splash)
       window.removeEventListener("resize", resize)
       cancelAnimationFrame(animId)
     }

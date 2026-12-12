@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createFleet } from '../sea-kayak-app/app/lib/kayaks.ts';
+import { createRippleField } from '../sea-kayak-app/app/lib/ripples.ts';
 import { approach, arrangeFleet, createFleetBodies, fleetLayout, getFleetClipBottom, resizeFleetBodies, stepFleet } from '../sea-kayak-app/app/lib/fleet-motion.ts';
 
 const fleet = createFleet(Array.from({ length: 80 }, (_, index) => `https://example.test/${index}`));
@@ -154,6 +155,30 @@ test('dismissing the preview sends the speaker back toward its place in the flee
     assert.ok(distance() < atBubble);
     assert.equal(boat.zoom, 1);
   }
+});
+
+test('only free kayaks drift when a wave reaches them', () => {
+  const lineup = arrangeFleet(fleet.slice(0, 1), false);
+  const [calm] = createFleetBodies(lineup, 520, 480);
+  const drifting = structuredClone(calm), held = structuredClone(calm);
+  const speaker = structuredClone(calm);
+  const field = createRippleField(520, 480);
+  const trip = approach(speaker, { x: calm.x, y: calm.y });
+  trip.elapsed = trip.duration;
+  field.tap(calm.x - 80, calm.y, 0);
+  for (let i = 0; i < 60; i++) {
+    field.update(i * 1000 / 60);
+    const nav = { fleet: lineup, time: i / 60, trip: null };
+    stepFleet([calm], 1 / 60, 520, 480, nav);
+    const water = { ...nav, currentAt: field.currentAt };
+    stepFleet([drifting], 1 / 60, 520, 480, water);
+    stepFleet([held], 1 / 60, 520, 480, { ...water, held: held.id });
+    stepFleet([speaker], 1 / 60, 520, 480, { ...water, trip });
+    if (i === 6) assert.deepEqual(drifting, calm);
+  }
+  assert.ok(drifting.x > calm.x + 3);
+  assert.equal(held.x, trip.destination.x);
+  assert.equal(speaker.x, trip.destination.x);
 });
 
 test('every article can paddle to its bubble, stop, and follow the tail through rotation', () => {
