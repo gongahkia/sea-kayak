@@ -30,12 +30,6 @@ With this frustration nagging at me, I created `Sea Kayak` to make it easier to 
 
 Use the live website [**here**](https://sea-kayak.vercel.app/).
 
-Choose **Paddle the Ocean** to meet the kayaker carrying today's pick. The pick stays the same until midnight in Singapore, as long as it's still available. Sea Kayak favors unread stories from the past week and falls back to older links when needed.
-
-Tap a kayak to preview its story. Tap open water to send it back, then paddle again to call a random kayak. **Read article** opens the original source in a new tab. Only opened links count toward your seven-day reading history, which stays on your device.
-
-Tap the water to make ripples that gently push passing kayaks. Where ripples meet, the waves can grow stronger or cancel each other out. Splash a few times and a kayaker might object. If two kayaks bump, the paddlers apologise.
-
 [RSS feeds and official listings](#coverage) are scraped daily at [SGT 12am](#architecture).
 
 > [!IMPORTANT]
@@ -77,18 +71,16 @@ Tap the water to make ripples that gently push passing kayaks. Where ripples mee
 * [SAL Practitioner subject-area listings](https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner)
 * [Singapore Academy of Law Journal current issue](https://journalsonline.academypublishing.org.sg/Journals/Singapore-Academy-of-Law-Journal/Current-Issue)
 * [SG Courts judgments](https://www.elitigation.sg/gd)
-* [PDPC enforcement decisions and voluntary undertakings](https://www.pdpc.gov.sg/organisations/regulations-decisions/enforcement-decisions) (public listing API)
-* [CCS public register](https://www.ccs.gov.sg/case-register/public-register/) (category listings)
+* [PDPC enforcement decisions and voluntary undertakings](https://www.pdpc.gov.sg/organisations/regulations-decisions/enforcement-decisions) *(public listing API)*
+* [CCS public register](https://www.ccs.gov.sg/case-register/public-register/) *(category listings)*
 * [Ministry of Law newsroom](https://www.mlaw.gov.sg/newsroom/news/)
 * [MAS enforcement actions](https://www.mas.gov.sg/regulation/enforcement/enforcement-actions)
 * [IPOS legal decisions](https://www.ipos.gov.sg/manage-ip/resolveip-disputes-overview/legal-decisions/legal-decision-list/)
-* [Bills introduced in Parliament](https://www.parliament.gov.sg/parliamentary-business/bills-introduced) (first reading PDFs)
+* [Bills introduced in Parliament](https://www.parliament.gov.sg/parliamentary-business/bills-introduced) *(first reading PDFs)*
 
 ## Architecture
 
-![Sea Kayak checks legal sources at midnight in Singapore through GitHub Actions. The browser chooses a daily article from GitHub or a backup on Vercel. Kayakers preview stories against an ocean that reflects Singapore weather from Open-Meteo.](./asset/reference/architecture/architecture.png)
-
-[Editable Excalidraw diagram](./asset/reference/architecture/architecture.excalidraw)
+![](./asset/reference/architecture/architecture.png)
 
 ## Issues
 
