@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createFleet } from '../sea-kayak-app/app/lib/kayaks.ts';
-import { createFleetBodies, getFleetClipBottom, resizeFleetBodies, stepFleet } from '../sea-kayak-app/app/lib/fleet-motion.ts';
+import { approach, arrangeFleet, createFleetBodies, fleetLayout, getFleetClipBottom, resizeFleetBodies, stepFleet } from '../sea-kayak-app/app/lib/fleet-motion.ts';
 
 const fleet = createFleet(Array.from({ length: 80 }, (_, index) => `https://example.test/${index}`));
 const body = (id, x, y, vx = 0, vy = 0) => ({ id, x, y, vx, vy, radius: 35 });
@@ -117,4 +117,94 @@ test('ordinary drift and collisions do not relocate boats across the scene', () 
       bodies.forEach((b, i) => assert.ok(Math.hypot(b.x - previous[i].x, b.y - previous[i].y) < 2, `Boat ${i} jumped on frame ${frame} at width ${width}`));
     }
   }
+});
+
+test('story kayaks cruise bow-first with varying effort, and a focused kayak holds still', () => {
+  const lineup = arrangeFleet(fleet.slice(0, 4), false);
+  const bodies = createFleetBodies(lineup, 1200, 800);
+  const held = structuredClone(bodies[0]);
+  const effort = new Set();
+  for (let frame = 0; frame < 360; frame++) {
+    stepFleet(bodies, 1 / 60, 1200, 800, { fleet: lineup, time: frame / 60, trip: null, held: held.id });
+    assert.deepEqual(bodies[0], held);
+    for (const boat of bodies.slice(1)) {
+      assert.ok(Math.abs(boat.vx * Math.cos(boat.heading) + boat.vy * Math.sin(boat.heading)) < 1e-6);
+      assert.ok(boat.vx * Math.sin(boat.heading) - boat.vy * Math.cos(boat.heading) >= 0);
+      effort.add(Math.round(boat.effort * 10));
+    }
+  }
+  assert.ok(effort.size > 3);
+});
+
+test('dismissing the preview sends the speaker back toward its place in the fleet', () => {
+  for (const [width, height, limit] of [[390, 844, 4], [568, 320, 4], [1280, 800, 8]]) {
+    const layout = fleetLayout(width, height);
+    assert.equal(layout.limit, limit);
+    const lineup = arrangeFleet(fleet.slice(0, limit), layout.landscape);
+    const boats = createFleetBodies(lineup, width, height);
+    const boat = boats[0], home = { x: boat.x, y: boat.y };
+    const trip = approach(boat, { x: width / 2, y: height / 2, vertical: layout.landscape });
+    trip.elapsed = trip.duration;
+    stepFleet(boats, 0, width, height, { fleet: lineup, trip, time: 0 });
+    const distance = () => Math.hypot(boat.x - home.x, boat.y - home.y);
+    const atBubble = distance();
+    for (let frame = 1; frame <= 90; frame++) {
+      stepFleet(boats, 1 / 60, width, height, { fleet: lineup, trip: null, time: frame / 60 });
+    }
+    assert.ok(distance() < atBubble);
+    assert.equal(boat.zoom, 1);
+  }
+});
+
+test('every article can paddle to its bubble, stop, and follow the tail through rotation', () => {
+  for (const [width, height] of [[320,568], [390,844], [568,320], [1280,800]]) {
+    const vertical = height < 480;
+    const lineup = arrangeFleet(fleet.slice(0, 4), vertical);
+    for (let index = 0; index < lineup.length; index++) {
+      const boats = createFleetBodies(lineup, width, height);
+      const boat = boats[index];
+      const trip = approach(boat, { x: vertical ? 84 : width / 2, y: vertical ? height / 2 : height * 0.3, vertical });
+      const navigation = { fleet: lineup, trip, time: 0 };
+      const initial = { x: boat.x, y: boat.y };
+      for (let frame = 0; frame < 100; frame++) {
+        navigation.time = frame / 60;
+        stepFleet(boats, 1 / 60, width, height, navigation);
+        if (frame === 15) {
+          assert.equal(trip.arrived, false);
+          assert.ok(Math.hypot(boat.x - initial.x, boat.y - initial.y) > 0);
+          assert.ok(boat.effort > 0);
+        }
+      }
+      assert.equal(trip.arrived, true);
+      assert.equal(boat.id, lineup[index].id);
+      assert.equal(boat.x, trip.destination.x);
+      assert.equal(boat.y, trip.destination.y);
+      assert.ok(Math.abs((vertical ? Math.sin : Math.cos)(boat.heading)) < 1e-6);
+      trip.destination = { x: width / 2, y: 122, vertical: !vertical };
+      stepFleet(boats, 0, width, height, navigation);
+      assert.equal(boat.x, width / 2);
+      assert.equal(boat.y, 122);
+      assert.equal(boat.zoom, 1.45);
+      navigation.trip = null;
+      stepFleet(boats, 1 / 60, width, height, navigation);
+      assert.ok(boat.zoom < 1.45 && boat.zoom > 1.4);
+      for (let i = 0; i < 60; i++) stepFleet(boats, 1 / 60, width, height, navigation);
+      assert.equal(boat.zoom, 1);
+    }
+  }
+});
+
+test('reduced motion places the speaker immediately and skips subsequent motion', () => {
+  const lineup = arrangeFleet(fleet.slice(0, 3), false);
+  const boats = createFleetBodies(lineup, 390, 844);
+  const trip = approach(boats[0], { x: 195, y: 280 });
+  trip.elapsed = trip.duration;
+  const navigation = { fleet: lineup, time: 0, trip };
+  stepFleet(boats, 0, 390, 844, navigation);
+  assert.equal(trip.arrived, true);
+  assert.equal(boats[0].x, 195);
+  assert.equal(boats[0].y, 280);
+  const still = structuredClone(boats);
+  stepFleet(boats, 0, 390, 844, navigation);
+  assert.deepEqual(boats, still);
 });
