@@ -28,6 +28,8 @@ export function getSource(url: string, title: string = ""): string {
     if (hostMatches("singaporelawwatch.sg")) return "Singapore Law Watch"
     if (hostMatches("mlaw.gov.sg")) return "MinLaw"
     if (hostMatches("mas.gov.sg")) return "MAS"
+    if (hostMatches("ipos.gov.sg")) return "IPOS"
+    if (hostMatches("parliament.gov.sg")) return "Parliament"
     if (hostMatches("smulexicon.com")) return "SMU Lexicon"
     if (hostMatches("elitigation.sg") || hostMatches("judiciary.gov.sg")) return "SG Courts"
     if (hostMatches("pdpc.gov.sg")) return "PDPC"
@@ -79,10 +81,47 @@ export function getSourceLabel(url: string, title: string = ""): string {
   }
 }
 
+type Publication = { key: string, priority: number, citation?: string }
+
+function publication(url: URL, item: RouteItem): Publication | null {
+  const host = url.hostname.replace(/^www\./, "")
+  const path = url.pathname
+  const lawWatch = host === "singaporelawwatch.sg"
+  const secure = url.protocol === "https:" ? 2 : 1
+  // Only match citations on the documents themselves. Commentaries can cite the same case.
+  const judgment = lawWatch && /^\/Portals\/0\/Docs\/Judgments\//i.test(path)
+  const official = (host === "elitigation.sg" && path.startsWith("/gd/s/")) ||
+    (host === "ipos.gov.sg" && path.includes("/legal-decision-list/"))
+  if (judgment || official) {
+    const citation = item.citation || item.title.match(/\[\d{4}\] SG(?:IPOS|ITBR|SCT) \d+$/)?.[0]
+    if (citation) return { key: citation, priority: official ? 3 : secure, citation }
+  }
+  if (host === "sso.agc.gov.sg") {
+    const bill = /^\/+Bills-Supp\/(\d+)-(\d{4})\//i.exec(path)
+    if (bill) {
+      const citation = "Bill No. " + bill[1] + "/" + bill[2]
+      return { key: citation, citation, priority: 1 }
+    }
+  }
+  if (host === "parliament.gov.sg" && path.startsWith("/api/media/") && item.citation && /^Bill No\. \d+\/\d{4}$/.test(item.citation)) {
+    return { key: item.citation, citation: item.citation, priority: 2 }
+  }
+  // Restrict headline matching to long titles in known syndication and migration paths.
+  const title = item.title.trim().replace(/\s+/g, " ").toLowerCase()
+  if (title.length >= 50) {
+    if (lawWatch && /^\/Portals\/0\/Commentaries\//i.test(path)) return { key: "commentary:" + title, priority: secure }
+    if (host === "lexology.com" && path === "/library/detail.aspx") return { key: "commentary:" + title, priority: 0 }
+    if (host === "mlaw.gov.sg") return { key: "minlaw:" + title, priority: path.startsWith("/newsroom/news/") ? 1 : 0 }
+  }
+  if (lawWatch) return { key: "slw:" + path + url.search, priority: secure }
+  return null
+}
+
 export function normalizeRouteData(data: unknown): RouteItem[] {
   if (!Array.isArray(data)) return []
   const items: RouteItem[] = []
   const seen = new Set<string>()
+  const publications = new Map<string, { index: number, priority: number }>()
   for (const value of data) {
     const raw: unknown = typeof value === "string" ? { url: value } : value
     if (!raw || typeof raw !== "object" || Array.isArray(raw)) continue
@@ -91,8 +130,9 @@ export function normalizeRouteData(data: unknown): RouteItem[] {
     const url = item.url.trim()
     if (/[\u0000-\u0020\u007f]/.test(url)) continue
     if ([item.title, item.description, item.published, item.citation].some(field => field != null && typeof field !== "string")) continue
+    let parsed: URL
     try {
-      const parsed = new URL(url)
+      parsed = new URL(url)
       if (!["http:", "https:"].includes(parsed.protocol) || parsed.username || parsed.password) continue
       parsed.hash = ""
       if (seen.has(parsed.href)) continue
@@ -100,13 +140,31 @@ export function normalizeRouteData(data: unknown): RouteItem[] {
     } catch {
       continue
     }
-    items.push({
+    const article = {
       url,
       title: typeof item.title === "string" ? item.title : "",
       description: typeof item.description === "string" ? item.description : "",
       published: typeof item.published === "string" ? item.published : "",
       citation: typeof item.citation === "string" ? item.citation : "",
-    })
+    }
+    const match = publication(parsed, article)
+    if (match) {
+      const previous = publications.get(match.key)
+      if (previous && previous.priority >= match.priority) continue
+      const index = previous?.index ?? items.length
+      publications.set(match.key, { index, priority: match.priority })
+      items[index] = { ...article, citation: match.citation ?? article.citation }
+    } else items.push(article)
   }
   return items
+}
+
+export function previewCopy(item: RouteItem) {
+  const clean = (s: string) => s.replace(/\s+/g, " ").trim()
+  const original = clean(item.title)
+  const citation = clean(item.citation || "")
+  const title = citation && original.endsWith(citation) ? original.slice(0, -citation.length).trim() : original
+  const description = clean(item.description)
+  const repeats = [original, title, citation].some(text => text.toLowerCase() === description.toLowerCase())
+  return { title: title || "Open the original story", citation, description: repeats ? "" : description }
 }
