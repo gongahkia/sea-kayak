@@ -22,6 +22,11 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
+/* let the ocean receive taps in the gaps between controls */
+.home-controls :is(.neobrutalist-button-container, button, p) {
+  pointer-events: auto;
+}
+
 /* Neobrutalist button styles */
 .neobrutalist-button-container {
   position: relative;
@@ -59,6 +64,142 @@ body {
   background-color: rgba(30, 41, 59, 0.7);
   z-index: 1;
   border-radius: 0.5rem;
+}
+
+.kayak-target {
+  position: absolute;
+  left: 0;
+  top: 0;
+  overflow: visible;
+  border-radius: 50%;
+  pointer-events: auto;
+  cursor: pointer;
+  transition: none;
+  touch-action: manipulation;
+}
+
+.kayak-target span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 76px;
+  height: 16px;
+  margin: -8px 0 0 -38px;
+  border-radius: 8px;
+}
+
+.kayak-target:disabled { cursor: default; }
+
+.kayak-target:focus-visible { outline: none; }
+
+.story-stage {
+  width: 100%;
+  max-width: 460px;
+  padding-top: 144px;
+}
+
+.kayak-landing {
+  position: absolute;
+  left: 50%;
+  top: -74px;
+}
+
+.story-bubble {
+  --ink: #101820;
+  --paper: #fff;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  max-height: max(260px, calc(100svh - 184px));
+  color: var(--ink);
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  border-radius: 26px;
+  box-shadow: 5px 6px 0 var(--ink);
+  overflow-wrap: anywhere;
+  transform-origin: top center;
+}
+
+.story-night {
+  --ink: #e0f2fe;
+  --paper: #172338;
+  box-shadow: 5px 6px 0 #0a0f28;
+}
+
+.story-tail {
+  position: absolute;
+  left: calc(50% - 26px);
+  top: -32px;
+  overflow: visible;
+}
+
+.story-copy {
+  /* the fade sits in the bottom padding unless there is more to scroll */
+  mask-image: linear-gradient(black calc(100% - 1rem), transparent);
+}
+
+.story-open {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 9px;
+}
+
+.story-open:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-height: 480px) and (min-width: 460px) {
+  .home-controls {
+    max-width: min(60vw, 460px);
+    gap: 12px;
+  }
+  .home-controls > div { max-width: 100%; }
+  .home-controls button { font-size: 14px; }
+  .story-stage {
+    max-width: 620px;
+    padding: 0 0 0 144px;
+  }
+  .kayak-landing { top: 50%; left: -74px; }
+  .story-bubble {
+    max-height: calc(100svh - 32px);
+    transform-origin: left center;
+  }
+  .story-tail {
+    top: calc(50% - 16px);
+    left: -42px;
+    transform: rotate(-90deg);
+  }
+  .story-copy h2 { font-size: 19px; }
+}
+
+@media (max-width: 360px), (max-height: 480px) {
+  .story-open { padding: 0 10px; gap: 4px; }
+}
+
+@media (max-width: 320px) {
+  .story-copy h2 { font-size: 18px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .story-arrived {
+    animation: speak 240ms cubic-bezier(.2, .85, .32, 1.2) both;
+  }
+  @keyframes speak {
+    from { opacity: 0; transform: scale(0.88); }
+    to { opacity: 1; transform: scale(1); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }
 
 @layer utilities {

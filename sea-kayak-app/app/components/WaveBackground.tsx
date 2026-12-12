@@ -1,15 +1,21 @@
 "use client"
 
-import { useRef, useEffect, useMemo, type RefObject } from "react"
-import { createFleet, drawKayaker } from "../lib/kayaks"
-import { createFleetBodies, getFleetClipBottom, resizeFleetBodies, stepFleet, type FleetBody } from "../lib/fleet-motion"
+import { useRef, useEffect, useMemo, useState, type RefObject } from "react"
+import { createFleet, createKayakMask, drawKayaker } from "../lib/kayaks"
+import { approach, arrangeFleet, createFleetBodies, fleetLayout, getFleetClipBottom, resizeFleetBodies, stepFleet, type Approach, type FleetBody } from "../lib/fleet-motion"
+import type { RouteItem } from "../lib/sources"
+import { keepOnWater } from "../lib/reading"
 
 type WeatherCategory = "clear" | "cloudy" | "rain" | "storm"
 
 interface WaveBackgroundProps {
   sgtHour: number
   weatherCategory: WeatherCategory
-  readArticles: string[]
+  stories: RouteItem[]
+  current: RouteItem | null
+  onPreview: (article: RouteItem) => void
+  onArrival: (url: string | null) => void
+  onDismiss: () => void
   shorelineRef: RefObject<HTMLCanvasElement | null>
   aboutTextRef: RefObject<HTMLDivElement | null>
   controlsRef: RefObject<HTMLDivElement | null>
@@ -117,11 +123,33 @@ function spawnCrest(w: number, h: number): Crest {
   }
 }
 
-export default function WaveBackground({ sgtHour, weatherCategory, readArticles, shorelineRef, aboutTextRef, controlsRef, previewRef }: WaveBackgroundProps) {
+export default function WaveBackground({ sgtHour, weatherCategory, stories, current, onPreview, onArrival, onDismiss, shorelineRef, aboutTextRef, controlsRef, previewRef }: WaveBackgroundProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
-  const fleet = useMemo(() => createFleet(readArticles), [readArticles])
-  const stateRef = useRef({ sgtHour, weatherCategory, fleet })
-  stateRef.current = { sgtHour, weatherCategory, fleet }
+  const hitLayer = useRef<HTMLDivElement>(null)
+  const hovered = useRef<string | null>(null)
+  const focused = useRef<string | null>(null)
+  const started = useRef(0)
+  const [layout, setLayout] = useState(() => fleetLayout(0, 0))
+  const visible = useMemo(() => keepOnWater(stories, current, layout.limit).slice(0, layout.limit), [stories, layout, current])
+  const fleet = useMemo(() => arrangeFleet(createFleet(visible.map(item => item.url)), layout.landscape), [visible, layout])
+  const stateRef = useRef({ sgtHour, weatherCategory, fleet, current, onArrival, layout })
+  useEffect(() => {
+    stateRef.current = { sgtHour, weatherCategory, fleet, current, onArrival, layout }
+  }, [sgtHour, weatherCategory, fleet, current, onArrival, layout])
+
+  useEffect(() => {
+    if (!current) return
+    hovered.current = focused.current = null
+    onArrival(null)
+    started.current = performance.now()
+    if (!canvasRef.current?.getContext("2d") || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      onArrival(current.url)
+      return
+    }
+    // Some browsers suspend animation frames while keeping the page interactive.
+    const timeout = window.setTimeout(() => onArrival(current.url), 1600)
+    return () => clearTimeout(timeout)
+  }, [current, onArrival])
 
   useEffect(() => {
     const canvas = canvasRef.current
@@ -129,16 +157,22 @@ export default function WaveBackground({ sgtHour, weatherCategory, readArticles,
     const ctx = canvas.getContext("2d")
     if (!ctx) return
 
+    const kayakMask = createKayakMask()
     let animId: number
     let time = 0
     const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)")
     let previousFrame = 0
     let bodies: FleetBody[] = []
+    let trip: Approach | null = null
     let previousFleet = stateRef.current.fleet
+    let previousLayout = stateRef.current.layout
     let previousWidth = 0
     let previousHeight = 0
+    let lastHitUpdate = 0
 
     const resize = () => {
+      const { innerWidth: width, innerHeight: height } = window
+      setLayout(fleetLayout(width, height))
       const dpr = window.devicePixelRatio || 1
       canvas.width = window.innerWidth * dpr
       canvas.height = window.innerHeight * dpr
@@ -179,8 +213,9 @@ export default function WaveBackground({ sgtHour, weatherCategory, readArticles,
     const draw = (timestamp: number) => {
       const elapsed = previousFrame ? Math.min((timestamp - previousFrame) / 1000, 0.05) : 0
       previousFrame = timestamp
-      if (!motionQuery.matches) time += elapsed * 0.5
-      const { sgtHour: hour, weatherCategory: weather } = stateRef.current
+      const dt = motionQuery.matches ? 0 : elapsed
+      time += dt
+      const { sgtHour: hour, weatherCategory: weather, fleet: currentFleet, current, onArrival, layout } = stateRef.current
       const w = window.innerWidth
       const h = window.innerHeight
 
@@ -220,7 +255,7 @@ export default function WaveBackground({ sgtHour, weatherCategory, readArticles,
       ctx.textBaseline = "middle"
       ctx.textAlign = "center"
       for (const c of crests) {
-        c.life += 1
+        c.life += dt * 60
         // Fade in / out opacity
         let alpha = c.baseOpacity
         if (c.life < c.fadeIn) {
@@ -241,7 +276,7 @@ export default function WaveBackground({ sgtHour, weatherCategory, readArticles,
         ctx.fillStyle = `rgba(255,255,255,${Math.max(0, alpha)})`
         ctx.fillText("(", 0, 0)
         ctx.restore()
-        c.y -= c.driftSpeed
+        c.y -= c.driftSpeed * dt * 60
         // Respawn when life expires or drifts off screen
         if (c.life >= c.maxLife || c.y < -c.size * 2) {
           const fresh = spawnCrest(w, h)
@@ -249,47 +284,9 @@ export default function WaveBackground({ sgtHour, weatherCategory, readArticles,
         }
       }
 
-      const currentFleet = stateRef.current.fleet
-      const resized = previousWidth !== w || previousHeight !== h
-      if (resized || currentFleet !== previousFleet) {
-        if (previousWidth && previousHeight && resized) {
-          resizeFleetBodies(bodies, w / previousWidth, h / previousHeight)
-        }
-        bodies = createFleetBodies(currentFleet, w, h, bodies)
-        previousFleet = currentFleet
-        previousWidth = w
-        previousHeight = h
-      }
-      stepFleet(bodies, motionQuery.matches ? 0 : elapsed, w, h)
-      const shoreTop = shorelineRef.current?.getBoundingClientRect().top ?? Infinity
-      const textTop = aboutTextRef.current?.getBoundingClientRect().top ?? Infinity
-      const waterBottom = getFleetClipBottom(h, shoreTop, textTop)
-      if (waterBottom > 0) {
-        ctx.save()
-        ctx.beginPath()
-        ctx.rect(0, 0, w, waterBottom)
-        ctx.clip()
-        const masks = [...(controlsRef.current?.querySelectorAll<HTMLElement>("#paddle, #island, #info, p, [role='alert'], [role='status']") ?? [])]
-        const preview = previewRef.current
-        if (preview && Number(getComputedStyle(preview).opacity) > 0) masks.push(preview)
-        // masks cover boats without changing their positions or collision boundaries.
-        for (const element of masks) {
-          const rect = element.getBoundingClientRect()
-          if (!rect.width || !rect.height) continue
-          ctx.beginPath()
-          ctx.rect(0, 0, w, h)
-          ctx.rect(rect.left - 4, rect.top - 4, rect.width + 8, rect.height + 8)
-          ctx.clip("evenodd")
-        }
-        currentFleet.forEach((kayak, index) => {
-          drawKayaker(ctx, kayak, w, bodies[index], time)
-        })
-        ctx.restore()
-      }
-
+      const isNightish = hour >= 19 || hour < 6.5
       // Rain ripples (top-down droplet impacts)
       if (weather === "rain" || weather === "storm") {
-        const isNightish = hour >= 19 || hour < 6.5
         ctx.lineWidth = 1
         for (const r of ripples) {
           const life = r.radius / r.maxRadius
@@ -311,15 +308,80 @@ export default function WaveBackground({ sgtHour, weatherCategory, readArticles,
               ctx.fill()
             }
           }
-          r.radius += r.expandSpeed
+          r.radius += r.expandSpeed * dt * 60
           if (r.radius >= r.maxRadius) {
             Object.assign(r, spawnRipple(w, h))
           }
         }
       }
 
+      const resized = previousWidth !== w || previousHeight !== h
+      const changed = resized || currentFleet !== previousFleet
+      if (changed) {
+        if (previousWidth && previousHeight && resized) {
+          resizeFleetBodies(bodies, w / previousWidth, h / previousHeight)
+        }
+        const reposition = motionQuery.matches || previousLayout !== layout
+        bodies = createFleetBodies(currentFleet, w, h, reposition ? [] : bodies)
+        previousFleet = currentFleet
+        previousLayout = layout
+        previousWidth = w
+        previousHeight = h
+      }
+      const bubble = previewRef.current?.getBoundingClientRect()
+      const landing = previewRef.current?.querySelector(".kayak-landing")?.getBoundingClientRect()
+      const selected = bodies.find(body => body.id === current?.url)
+      if (bubble && landing && selected) {
+        const destination = { x: landing.left, y: landing.top, vertical: landing.left < bubble.left }
+        if (!trip || trip.id !== selected.id) trip = approach(selected, destination)
+        trip.destination = destination
+        trip.elapsed = motionQuery.matches ? trip.duration : Math.max(0, (timestamp - started.current) / 1000 - dt)
+      } else trip = null
+      const arrived = trip?.arrived
+      stepFleet(bodies, dt, w, h, {
+        fleet: currentFleet, time, trip, held: hovered.current ?? focused.current,
+      })
+      if (trip?.arrived && !arrived) onArrival(trip.id)
+      const shoreTop = shorelineRef.current?.getBoundingClientRect().top ?? Infinity
+      const textTop = aboutTextRef.current?.getBoundingClientRect().top ?? Infinity
+      const waterBottom = getFleetClipBottom(h, shoreTop, textTop)
+      if (hitLayer.current) hitLayer.current.hidden = waterBottom === 0
+      if (waterBottom > 0) {
+        ctx.save()
+        ctx.beginPath()
+        ctx.rect(0, 0, w, waterBottom)
+        ctx.clip()
+        const rect = bubble ?? controlsRef.current?.getBoundingClientRect()
+        const updateHits = changed || timestamp - lastHitUpdate > 60
+        if (updateHits) lastHitUpdate = timestamp
+        currentFleet.forEach((kayak, index) => {
+          const body = bodies[index]
+          const moving = trip?.id === kayak.id
+          const clearance = !moving && rect && (!bubble || trip?.arrived) ? Math.hypot(
+            Math.max(0, rect.left - body.x, body.x - rect.right),
+            Math.max(0, rect.top - body.y, body.y - rect.bottom)
+          ) : Infinity
+          ctx.globalAlpha = Math.max(0, Math.min(1, (clearance - 12) / (body.radius * 0.6)))
+          const highlight = !moving && (hovered.current === kayak.id || focused.current === kayak.id)
+          const pose = drawKayaker(ctx, kayak, w, body, time, body.zoom, highlight ? kayakMask : null)
+          const hit = hitLayer.current?.children[index] as HTMLButtonElement | undefined
+          if (!hit) return
+          hit.style.visibility = ctx.globalAlpha < 0.5 || body.y < 0 || body.y > waterBottom ? "hidden" : "visible"
+          if (updateHits || moving || highlight) {
+            hit.style.width = `${Math.max(36, 44 / pose.scale)}px`
+            hit.style.height = `${Math.max(pose.length + 12, 54 / pose.scale)}px`
+            hit.style.transform = `translate3d(${body.x}px,${body.y}px,0) translate(-50%,-50%) rotate(${pose.angle}rad) scale(${pose.scale})`
+            pose.paddles.forEach(({ seat, twist, shaftY, reach }, i) => {
+              const paddle = hit.children[i] as HTMLElement
+              paddle.style.transform = `translateY(${seat}px) rotate(${twist}rad) translateY(${shaftY}px) rotate(${reach}rad)`
+            })
+          }
+        })
+        ctx.restore()
+      }
+
       // Thunder flash
-      if (weather === "storm") {
+      if (weather === "storm" && !motionQuery.matches) {
         if (timestamp >= nextFlash) {
           flashOpacity = 0.35
           nextFlash = timestamp + 4000 + Math.random() * 8000
@@ -344,19 +406,43 @@ export default function WaveBackground({ sgtHour, weatherCategory, readArticles,
   }, [shorelineRef, aboutTextRef, controlsRef, previewRef])
 
   return (
-    <canvas
-      ref={canvasRef}
-      aria-hidden="true"
-      data-kayak-count={fleet.length}
-      style={{
-        position: "fixed",
-        top: 0,
-        left: 0,
-        width: "100vw",
-        height: "100vh",
-        zIndex: 0,
-        pointerEvents: "none",
-      }}
-    />
+    <>
+      <canvas
+        ref={canvasRef}
+        aria-hidden="true"
+        data-kayak-count={fleet.length}
+        onClick={current ? onDismiss : undefined}
+        style={{
+          position: "fixed",
+          top: 0,
+          left: 0,
+          width: "100vw",
+          height: "100vh",
+          zIndex: 0,
+          touchAction: "manipulation",
+          WebkitTapHighlightColor: "transparent",
+        }}
+      />
+      <div ref={hitLayer} className="fixed inset-0 pointer-events-none z-[1] overflow-hidden">
+        {visible.map((item, index) => (
+          <button
+            key={item.url}
+            type="button"
+            disabled={current === item}
+            aria-label={`Preview ${item.title || "article"}`}
+            aria-haspopup="dialog"
+            className="kayak-target"
+            style={{ visibility: "hidden" }}
+            onPointerEnter={() => { if (current !== item) hovered.current = item.url }}
+            onPointerLeave={() => { hovered.current = null }}
+            onFocus={() => { focused.current = item.url }}
+            onBlur={() => { focused.current = null }}
+            onClick={() => onPreview(item)}
+          >
+            {fleet[index].paddlers.map((_, i) => <span key={i} aria-hidden="true" />)}
+          </button>
+        ))}
+      </div>
+    </>
   )
 }
