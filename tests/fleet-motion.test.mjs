@@ -181,6 +181,26 @@ test('only free kayaks drift when a wave reaches them', () => {
   assert.equal(speaker.x, trip.destination.x);
 });
 
+test('a travelling kayak reports one impact at contact, not at the wider placement margin', () => {
+  const lineup = arrangeFleet(fleet.slice(0, 2), false);
+  const boats = createFleetBodies(lineup, 800, 600);
+  const [a, b] = boats;
+  Object.assign(a, { x: 320, y: 240, heading: Math.PI / 2 });
+  Object.assign(b, { x: 320 + a.radius + b.radius, y: 240, heading: -Math.PI / 2 });
+  const bumps = [];
+  const nav = { fleet: lineup, time: 0, held: b.id, trip: null, currentAt: () => ({ x: 65, y: 0 }),
+    onBump: (...ids) => bumps.push(ids) };
+  stepFleet(boats, 1 / 60, 800, 600, nav);
+  assert.deepEqual(bumps, []);
+  b.x = a.x + 45;
+  stepFleet(boats, 1 / 60, 800, 600, nav);
+  assert.deepEqual(bumps, [[a.id, b.id]]);
+  assert.ok(b.x - a.x > 45);
+  b.x = a.x + 45;
+  stepFleet(boats, 0, 800, 600, nav);
+  assert.equal(bumps.length, 1);
+});
+
 test('every article can paddle to its bubble, stop, and follow the tail through rotation', () => {
   for (const [width, height] of [[320,568], [390,844], [568,320], [1280,800]]) {
     const vertical = height < 480;

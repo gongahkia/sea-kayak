@@ -180,6 +180,7 @@ type Navigation = {
   trip: Approach | null
   held?: string | null
   currentAt?: (x: number, y: number) => { x: number, y: number }
+  onBump?: (a: string, b: string) => void
 }
 
 // project the hull and paddle reach onto the direction of contact
@@ -244,6 +245,10 @@ export function stepFleet(bodies: FleetBody[], elapsed: number, width: number, h
         b.x += nx * push * (1 - share)
         b.y += ny * push * (1 - share)
         const approach = (b.vx - a.vx) * nx + (b.vy - a.vy) * ny
+        const arriving = trip && !trip.arrived && (a.id === trip.id || b.id === trip.id)
+        if (pass === 0 && dt > 0 && (approach < 0 || (arriving && push > 1))) {
+          navigation?.onBump?.(a.id, b.id)
+        }
         if (approach < 0) {
           const impulse = -approach * 0.85
           a.vx -= impulse * nx

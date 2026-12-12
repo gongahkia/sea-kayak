@@ -6,6 +6,7 @@ import { approach, arrangeFleet, createFleetBodies, fleetLayout, getFleetClipBot
 import type { RouteItem } from "../lib/sources"
 import { keepOnWater } from "../lib/reading"
 import { createRippleLayer } from "../lib/ripples"
+import { createReactions, drawReactions } from "../lib/reactions"
 
 type WeatherCategory = "clear" | "cloudy" | "rain" | "storm"
 
@@ -159,6 +160,7 @@ export default function WaveBackground({ sgtHour, weatherCategory, stories, curr
     if (!ctx) return
 
     const kayakMask = createKayakMask()
+    const reactions = createReactions()
     let tapRipples: ReturnType<typeof createRippleLayer> = null
     let animId: number
     let time = 0
@@ -188,6 +190,8 @@ export default function WaveBackground({ sgtHour, weatherCategory, stories, curr
       const { clientX: x, clientY: y } = event
       tapRipples ??= createRippleLayer(window.innerWidth, window.innerHeight)
       tapRipples?.tap(x, y, now)
+      const visible = bodies.filter((_, i) => (hitLayer.current?.children[i] as HTMLElement)?.style.visibility === "visible")
+      reactions.splash(visible, x, y, now)
     }
     resize()
     canvas.addEventListener("click", splash)
@@ -351,6 +355,7 @@ export default function WaveBackground({ sgtHour, weatherCategory, stories, curr
       const waves = tapRipples?.update(timestamp, motionQuery.matches) ? tapRipples : null
       stepFleet(bodies, dt, w, h, {
         fleet: currentFleet, time, trip, held: hovered.current ?? focused.current, currentAt: waves?.currentAt,
+        onBump: changed ? undefined : (a, b) => reactions.bump(a, b, timestamp),
       })
       if (trip?.arrived && !arrived) onArrival(trip.id)
       const shoreTop = shorelineRef.current?.getBoundingClientRect().top ?? Infinity
@@ -389,6 +394,7 @@ export default function WaveBackground({ sgtHour, weatherCategory, stories, curr
             })
           }
         })
+        drawReactions(ctx, reactions.active(timestamp), bodies, timestamp, w, waterBottom, isNightish, rect, current?.url)
         ctx.restore()
       }
 
