@@ -1,10 +1,9 @@
-/** Daily source coverage and order match the original ingestion pipeline. */
+/** Feed order determines priority when multiple sources return the same link. */
 export const RSS_URL_ARRAY = [
   "https://www.singaporelawwatch.sg/Portals/0/RSS/SuperFeed.xml",
   "https://www.singaporelawwatch.sg/Portals/0/RSS/Judgments.xml",
   "https://www.singaporelawwatch.sg/Portals/0/RSS/Commentaries.xml",
   "https://www.singaporelawwatch.sg/Portals/0/RSS/Headlines.xml",
-  "https://www.mlaw.gov.sg/feed.xml",
   "https://sso.agc.gov.sg/What's-New/New-Legislation/RSS",
   "https://blog.nus.edu.sg/lawresearch/feed/",
   "https://smulexicon.com/feed/",
@@ -38,7 +37,11 @@ export const UNSTRUCT_URL_ARRAY = [
   "https://www.ccs.gov.sg/case-register/public-register/consumer-protection--fair-trading-/",
   "https://www.ccs.gov.sg/case-register/public-register/commitments-and-remedies/",
   "https://www.ccs.gov.sg/case-register/public-register/government-advisories/",
-  "https://www.ccs.gov.sg/case-register/public-register/market-studies/"
+  "https://www.ccs.gov.sg/case-register/public-register/market-studies/",
+  "https://www.mlaw.gov.sg/newsroom/news/",
+  "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions",
+  "https://www.ipos.gov.sg/manage-ip/resolveip-disputes-overview/legal-decisions/legal-decision-list/",
+  "https://www.parliament.gov.sg/parliamentary-business/bills-introduced"
 ];
 
 export const LOCAL_RSS_ARRAY = [

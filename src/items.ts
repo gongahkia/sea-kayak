@@ -3,7 +3,7 @@ import { isRecord, utcIso } from "./types.ts";
 import type { NewsItem } from "./types.ts";
 
 export const DESC_MAX = 200;
-const citationPattern = /\[(?:19|20)\d{2}\]\s+SG(?:CA|HC|HCR|FC|DC|MC|HCF|YC|PDPC)(?:\s*\([A-Za-z]+\))?\s+\d+/;
+const citationPattern = /\[(?:19|20)\d{2}\]\s+SG(?:CA|HC|HCR|FC|DC|MC|HCF|YC|SCT|ITBR|PDPC|IPOS)(?:\s*\([A-Za-z]+\))?\s+\d+/;
 
 export function extractCitation(...texts: string[]): string {
   for (const text of texts) {
@@ -28,7 +28,10 @@ export function cleanDescription(raw: string): string {
   if (!raw) return "";
   const $ = cheerio.load(raw, {}, false);
   $("script,style,template").remove();
-  const text = htmlText($.root().get(0));
+  return shortenDescription(htmlText($.root().get(0)));
+}
+
+export function shortenDescription(text: string): string {
   if (!/[\p{L}\p{N}]/u.test(text)) return "";
   const characters = Array.from(text);
   return characters.length > DESC_MAX ? characters.slice(0, DESC_MAX - 1).join("").trimEnd() + "…" : text;
