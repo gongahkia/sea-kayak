@@ -74,7 +74,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.singaporelawwatch.sg/Portals/0/RSS/Judgments.xml": {
       "items": [
@@ -891,10 +891,24 @@
           "citation": "[2026] SGHCF 28"
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.singaporelawwatch.sg/Portals/0/RSS/Commentaries.xml": {
       "items": [
+        {
+          "url": "https://www.singaporelawwatch.sg/Portals/0/Commentaries/RajahTann/2612-08%20The%20Conditional%20Benefit%20Principle%20in%20Maritime%20Insurance%20Contracts.pdf",
+          "title": "The conditional benefit principle in maritime insurance contracts – Is a third party bound by an arbitration clause?",
+          "description": "The UK Supreme Court decision in The Kingdom of Spain v The London Steam-Ship owners’ Mutual Insurance Association Limited No 2 UKSC 36 considered how the principle of conditional benefit applies to…",
+          "published": "2026-12-14T10:30:00+00:00",
+          "citation": ""
+        },
+        {
+          "url": "https://www.wongpartnership.com/frontend/web/upload/2026/12/08/BCAEnhancesGreenMarkIncentiveSchemeforExistingBuildings2.01796701119.pdf",
+          "title": "BCA enhances green mark incentive scheme for existing buildings 2.0",
+          "description": "On 26 November 2026, the Building and Construction Authority issued a circular (Circular) setting out enhancements to the Green Mark Incentive Scheme for Existing Buildings 2.0, applicable to owners…",
+          "published": "2026-12-14T10:30:00+00:00",
+          "citation": ""
+        },
         {
           "url": "https://www.singaporelawwatch.sg/Portals/0/Commentaries/RajahTann/2612-07_Consult%20CGAC%20Listing%20Rules%20CG%20Change.pdf",
           "title": "Proposed corporate governance changes: What SGX-listed companies should prepare for",
@@ -1839,37 +1853,9 @@
           "description": "The public consultation, which closes on 22 October 2026, seeks broader views and perspectives from interested parties on AI-related issues in Singapore’s copyright and patent regimes.",
           "published": "2026-09-16T10:30:00+00:00",
           "citation": ""
-        },
-        {
-          "url": "https://www.wongpartnership.com/frontend/web/upload/2026/09/07/BCALaunchesGreenMarkVersion71788748051.pdf",
-          "title": "BCA Launches Green Mark Version 7",
-          "description": "The refreshed Green Mark seeks to take sustainability standards to the next level and introduces key enhancements to accelerate decarbonisation of the built environment in support of Singapore’s broa…",
-          "published": "2026-09-15T10:30:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "https://www.allenandgledhill.com/sg/publication/articles/33422/scams-countermeasures-and-other-matters-bill-introduced-to-strengthen-measures-to-detect-disrupt-and-deter-scams",
-          "title": "Scams (Countermeasures) and Other Matters Bill introduced to strengthen measures to detect, disrupt, and deter scams",
-          "description": "The Bill seeks to amend the Protection from Scam Act 2025, the Online Criminal Harms Act 2023 and other legislation to strengthen Singapore’s levers to detect, disrupt, and deter scams.",
-          "published": "2026-09-15T10:30:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "https://dentons.rodyk.com/en/insights/alerts/2026/september/10/protecting-virtual-designs-in-singapore-and-malaysia",
-          "title": "Protecting virtual designs in Singapore and Malaysia",
-          "description": "As digital products and virtual environments become increasingly important, jurisdictions have responded differently to the challenge of protecting GUIs and other virtual designs. This article looks…",
-          "published": "2026-09-14T10:30:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "https://www.allenandgledhill.com/sg/publication/articles/33412/new-zealand-agreement-on-trade-in-essential-supplies-in-force",
-          "title": "Singapore-New Zealand Agreement on Trade in Essential Supplies in force",
-          "description": "The agreement is the world’s first legally binding bilateral supply chain resilience agreement and reflects both countries’ longstanding commitment to uphold free and unimpeded trade.",
-          "published": "2026-09-14T10:30:00+00:00",
-          "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.singaporelawwatch.sg/Portals/0/RSS/Headlines.xml": {
       "items": [
@@ -2441,7 +2427,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://sso.agc.gov.sg/What's-New/New-Legislation/RSS": {
       "items": [
@@ -5951,6 +5937,13 @@
     "https://blog.nus.edu.sg/lawresearch/feed/": {
       "items": [
         {
+          "url": "https://blog.nus.edu.sg/lawresearch/2026/12/14/agency-theories-essence-extension-and-equivocation/",
+          "title": "Agency Theories – Essence, Extension and Equivocation",
+          "description": "The essence of the law of agency as traditionally understood is that the agent, who acts for a principal, has the power to alter the principal’s legal position because both have consented to the agen…",
+          "published": "2026-12-14T00:55:00+00:00",
+          "citation": ""
+        },
+        {
           "url": "https://blog.nus.edu.sg/lawresearch/2026/12/07/how-should-we-s-c-o-r-e-medical-ai/",
           "title": "How Should We S.C.O.R.E. Medical AI?",
           "description": "The challenge of governing artificial intelligence begins with a deceptively simple question: how do we know whether a system is any good? In healthcare, that question cannot be answered simply by as…",
@@ -6005,16 +5998,9 @@
           "description": "When we think about the law of climate change, we almost reflexively think about public law: constitutional rights claims, emissions trading schemes, the Paris Agreement, judicial review of national…",
           "published": "2026-09-28T00:55:00+00:00",
           "citation": ""
-        },
-        {
-          "url": "https://blog.nus.edu.sg/lawresearch/2026/09/21/the-concept-of-control-in-singapores-regulatory-framework-for-crypto-assets/",
-          "title": "The Concept of ‘Control’ in Singapore’s Regulatory Framework for Crypto-assets",
-          "description": "In our chapter on Singapore in Control and Ownership of Digital Assets: A Comparative Law Survey published in 2026, we examine how ‘control’ influences the scope of the regulatory perimeter drawn by…",
-          "published": "2026-09-21T00:55:00+00:00",
-          "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://smulexicon.com/feed/": {
       "items": [
@@ -6089,7 +6075,7 @@
           "citation": "[2025] SGCA 28"
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://singaporeinternationalarbitration.wordpress.com/feed/": {
       "items": [
@@ -6164,7 +6150,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://lawgazette.com.sg/feed/": {
       "items": [
@@ -6239,10 +6225,24 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/judgments-1": {
       "items": [
+        {
+          "url": "http://www.singaporelawwatch.sg/Portals/0/Docs/Judgments/2026/[2026]%20SGHCR%2047.pdf",
+          "title": "Gan Wan Shan and others v Netto & Magin LLC and others [2026] SGHCR 47",
+          "description": "",
+          "published": "2026-12-14T02:30:00+00:00",
+          "citation": "[2026] SGHCR 47"
+        },
+        {
+          "url": "http://www.singaporelawwatch.sg/Portals/0/Docs/Judgments/2026/[2026]%20SGHC%20257.pdf",
+          "title": "Tan Keng Chuan Ryan and another v Huang Weiming Denis and another [2026] SGHC 257",
+          "description": "",
+          "published": "2026-12-14T02:30:00+00:00",
+          "citation": "[2026] SGHC 257"
+        },
         {
           "url": "http://www.singaporelawwatch.sg/Portals/0/Docs/Judgments/2026/[2026]%20SGHC%20256.pdf",
           "title": "Bank of India, Singapore Branch v Aw Cheok Huat (as private trustee in bankruptcy of Anju Sharma w/o Kirpa Ram and Kirpa Ram s/o Ishwar Dass) and another [2026] SGHC 256",
@@ -6298,23 +6298,9 @@
           "description": "",
           "published": "2026-12-04T02:30:00+00:00",
           "citation": "[2026] SGCA 47"
-        },
-        {
-          "url": "http://www.singaporelawwatch.sg/Portals/0/Docs/Judgments/2026/[2026]%20SGCA%2046.pdf",
-          "title": "Khalid bin K K Mohamad v Public Prosecutor [2026] SGCA 46",
-          "description": "",
-          "published": "2026-12-04T02:30:00+00:00",
-          "citation": "[2026] SGCA 46"
-        },
-        {
-          "url": "http://www.singaporelawwatch.sg/Portals/0/Docs/Judgments/2026/[2026]%20SGHC%20253.pdf",
-          "title": "Re Deepak Mishra (Rashmi Bothra and others, non-parties) and another matter [2026] SGHC 253",
-          "description": "",
-          "published": "2026-12-04T02:30:00+00:00",
-          "citation": "[2026] SGHC 253"
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/notices-and-directions": {
       "items": [
@@ -6389,10 +6375,24 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/commentaries": {
       "items": [
+        {
+          "url": "http://www.singaporelawwatch.sg/Portals/0/Commentaries/RajahTann/2612-08%20The%20Conditional%20Benefit%20Principle%20in%20Maritime%20Insurance%20Contracts.pdf",
+          "title": "The conditional benefit principle in maritime insurance contracts – Is a third party bound by an arbitration clause?",
+          "description": "",
+          "published": "2026-12-14T02:30:00+00:00",
+          "citation": ""
+        },
+        {
+          "url": "https://www.wongpartnership.com/frontend/web/upload/2026/12/08/BCAEnhancesGreenMarkIncentiveSchemeforExistingBuildings2.01796701119.pdf",
+          "title": "BCA enhances green mark incentive scheme for existing buildings 2.0",
+          "description": "",
+          "published": "2026-12-14T02:30:00+00:00",
+          "citation": ""
+        },
         {
           "url": "http://www.singaporelawwatch.sg/Portals/0/Commentaries/RajahTann/2612-07_Consult%20CGAC%20Listing%20Rules%20CG%20Change.pdf",
           "title": "Proposed corporate governance changes: What SGX-listed companies should prepare for",
@@ -6448,23 +6448,9 @@
           "description": "",
           "published": "2026-12-09T02:30:00+00:00",
           "citation": ""
-        },
-        {
-          "url": "https://shorturl.at/rImAZ",
-          "title": "[SAL Prac (Employment Law)]: Off the Desk But Still on the Payroll –The Evolution of Garden Leave Provisions in India",
-          "description": "",
-          "published": "2026-12-08T02:30:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "http://www.singaporelawwatch.sg/Portals/0/Commentaries/RajahTann/2612-02%20IMDA%20starter%20kit.pdf",
-          "title": "Ready, Set, Test: IMDA's New Starter Kit for Testing Agentic AI for Safety and Reliability",
-          "description": "",
-          "published": "2026-12-08T02:30:00+00:00",
-          "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.lexology.com/email/rss.aspx?tagType=5&tagRef=155&tagTitle=%20Singapore&extrajr=&extrawr=": {
       "items": [
@@ -6679,7 +6665,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/continuing-legal-education": {
       "items": [
@@ -6754,7 +6740,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Advocacy-and-Procedure": {
       "items": [
@@ -6829,7 +6815,7 @@
           "citation": "[2023] SAL Prac 4"
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Construction-and-Infrastructure": {
       "items": [
@@ -6904,7 +6890,7 @@
           "citation": "[2023] SAL Prac 21"
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Corporate": {
       "items": [
@@ -6979,7 +6965,7 @@
           "citation": "[2018] SAL Prac 7"
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Crime": {
       "items": [
@@ -7054,7 +7040,7 @@
           "citation": "[2023] SAL Prac 23"
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Employment-Law": {
       "items": [
@@ -7129,7 +7115,7 @@
           "citation": "[2023] SAL Prac 2"
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Family-and-Personal-Law": {
       "items": [
@@ -7204,7 +7190,7 @@
           "citation": "[2025] SAL Prac 33"
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Technology": {
       "items": [
@@ -7279,7 +7265,7 @@
           "citation": "[2024] SAL Prac 21"
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Insolvency-and-Restructuring": {
       "items": [
@@ -7354,7 +7340,7 @@
           "citation": "[2023] SAL Prac 22"
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Transportation": {
       "items": [
@@ -7429,7 +7415,7 @@
           "citation": "[2022] SAL Prac 17"
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/Singapore-Academy-of-Law-Journal/Current-Issue": {
       "items": [
@@ -7504,10 +7490,17 @@
           "citation": "(2026) 38 SAcLJ 675"
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.elitigation.sg/gd": {
       "items": [
+        {
+          "url": "https://www.elitigation.sg/gd/s/2026_SGHCR_47",
+          "title": "Gan Wan Shan & 2 Ors v Netto & Magin LLC & 5 Ors",
+          "description": "Civil Procedure — Stay of proceedings — Refusal or neglect to pay costs ordered in related proceedings — Order 21 rule 2(6) of the Rules of Court 2021",
+          "published": "2026-12-13T16:00:00+00:00",
+          "citation": "[2026] SGHCR 47"
+        },
         {
           "url": "https://www.elitigation.sg/gd/s/2026_SGHC_257",
           "title": "RYAN TAN KENG CHUAN & Anor v HUANG WEIMING DENIS & Anor",
@@ -7570,16 +7563,9 @@
           "description": "Criminal Procedure and Sentencing - Sentencing · Road Traffic - Offences - Unlawful entry into specified entry point by driving motor vehicle during restricted hours with insufficient value in the ER…",
           "published": "2026-12-08T16:00:00+00:00",
           "citation": "[2026] SGDC 394"
-        },
-        {
-          "url": "https://www.elitigation.sg/gd/s/2026_SGHCF_41",
-          "title": "YOC v YOD",
-          "description": "Family Law — Maintenance — Wife · Family Law — Matrimonial assets — Division — Negative contributions",
-          "published": "2026-12-08T16:00:00+00:00",
-          "citation": "[2026] SGHCF 41"
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.pdpc.gov.sg/api/listing-api?listingtype=enforcement_decisions&itemsperpage=20&pathname=/organisations/regulations-decisions/enforcement-decisions&sort=latest&page=1": {
       "items": [
@@ -7799,7 +7785,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/dominance-and-conduct/": {
       "items": [
@@ -7853,7 +7839,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/mergers-and-acquisitions/": {
       "items": [
@@ -7928,7 +7914,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/consumer-protection--fair-trading-/": {
       "items": [
@@ -8003,7 +7989,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/commitments-and-remedies/": {
       "items": [
@@ -8078,7 +8064,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/government-advisories/": {
       "items": [
@@ -8153,7 +8139,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/market-studies/": {
       "items": [
@@ -8172,7 +8158,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.mlaw.gov.sg/newsroom/news/": {
       "items": [
@@ -8247,7 +8233,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions": {
       "items": [
@@ -8322,7 +8308,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     },
     "https://www.ipos.gov.sg/manage-ip/resolveip-disputes-overview/legal-decisions/legal-decision-list/": {
       "items": [
@@ -8397,7 +8383,7 @@
           "citation": "[2026] SGIPOS 8"
         }
       ],
-      "last_success_utc": "2026-12-13T06:09:24.853+00:00"
+      "last_success_utc": "2026-12-14T05:58:53.267+00:00"
     }
   },
   "legacy": [
@@ -21518,6 +21504,13 @@
       "description": "Grounds (Trade Mark)",
       "published": "2026-06-22T16:00:00+00:00",
       "citation": "[2026] SGIPOS 8"
+    },
+    {
+      "url": "https://www.mlaw.gov.sg/newsroom/news/minister-of-state-zhulkarnain-abdul-rahim-assumes-chairmanship-of-the-unidroit-general-assembly-for-2026-2027-on-behalf-of-singapore-at-special-centenary-joint-session-in-rome/",
+      "title": "Minister of State Zhulkarnain Abdul Rahim Assumes Chairmanship of the UNIDROIT General Assembly for 2026 – 2027 on Behalf of Singapore at Special Centenary Joint Session in Rome",
+      "description": "",
+      "published": "2026-12-11T16:00:00+00:00",
+      "citation": ""
     }
   ]
 }
