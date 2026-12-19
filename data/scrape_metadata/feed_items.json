@@ -102,7 +102,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.singaporelawwatch.sg/Portals/0/RSS/Judgments.xml": {
       "items": [
@@ -877,7 +877,7 @@
           "citation": "[2026] SGHC 191"
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.singaporelawwatch.sg/Portals/0/RSS/Commentaries.xml": {
       "items": [
@@ -1862,7 +1862,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.singaporelawwatch.sg/Portals/0/RSS/Headlines.xml": {
       "items": [
@@ -2427,7 +2427,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://sso.agc.gov.sg/What's-New/New-Legislation/RSS": {
       "items": [
@@ -6000,7 +6000,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://smulexicon.com/feed/": {
       "items": [
@@ -6075,7 +6075,7 @@
           "citation": "[2025] SGCA 28"
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://singaporeinternationalarbitration.wordpress.com/feed/": {
       "items": [
@@ -6150,82 +6150,82 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://lawgazette.com.sg/feed/": {
       "items": [
+        {
+          "url": "https://lawgazette.com.sg/feature/how-therapeutic-interventions-can-help-families-move-forward/",
+          "title": "How Therapeutic Interventions Can Help Families Move Forward",
+          "description": "Two young children have not seen one parent for several months. Against a backdrop of mutual allegations, the parents remain locked in disagreement on access arrangements, and the dispute is escalati…",
+          "published": "2026-12-15T07:00:00+00:00",
+          "citation": ""
+        },
+        {
+          "url": "https://lawgazette.com.sg/feature/cross-examination/",
+          "title": "Cross-examination",
+          "description": "Cross-examination, like all art forms, needs practice to make perfect. Like all art, cross-examination, well-executed, is a joy to behold. It impresses, enthrals, and inspires all at once. Unlike som…",
+          "published": "2026-12-15T06:00:00+00:00",
+          "citation": ""
+        },
+        {
+          "url": "https://lawgazette.com.sg/practice/tech-talk/ai-model-licensing-commercial-lessons-from-singapore-and-china/",
+          "title": "AI Model Licensing: Commercial Lessons from Singapore and China",
+          "description": "I. Introduction Artificial intelligence model licensing has become a practical concern for legal and procurement teams. Model releases often do not follow the same pattern. Some use familiar software…",
+          "published": "2026-12-15T05:00:00+00:00",
+          "citation": ""
+        },
+        {
+          "url": "https://lawgazette.com.sg/practice/tech-talk/vibe-coding-and-the-law-lessons-from-the-bee-cheng-hiang-data-breach/",
+          "title": "Vibe Coding and the Law: Lessons from the Bee Cheng Hiang Data Breach",
+          "description": "Generative AI has placed the power to write software in almost anyone’s hands. The first AI-related data breach notified to Singapore’s Personal Data Protection Commission shows what can happen when…",
+          "published": "2026-12-15T04:00:00+00:00",
+          "citation": ""
+        },
+        {
+          "url": "https://lawgazette.com.sg/practice/the-young-lawyer/on-timesheets-invoicing-and-collection-part-1/",
+          "title": "On Timesheets, Invoicing, and Collection: Part 1",
+          "description": "Editor’s note: in this bimonthly column, our author explores what it means to practice well. Some aspects of practice are fun. Others, less so. In this multi-part piece, we’ll explore some of the mor…",
+          "published": "2026-12-13T07:00:00+00:00",
+          "citation": ""
+        },
+        {
+          "url": "https://lawgazette.com.sg/news/updates/new-council-members-interview-2026/",
+          "title": "New Council Members Interview 2026",
+          "description": "Four new members join the Council of the Law Society in January 2027: Siddartha Bodi, Foo Hsien Weng, Debby Lim and Jimmy Yim, SC. Between them, they span more than four decades of practice, from law…",
+          "published": "2026-12-13T06:00:00+00:00",
+          "citation": ""
+        },
+        {
+          "url": "https://lawgazette.com.sg/practice/the-young-lawyer/musings-unsolicited-advice-from-a-year-three-lawyer/",
+          "title": "Musings & (Unsolicited) Advice from a Year Three Lawyer",
+          "description": "On storms, difficult battles, and the people who sail with us. Editor’s note: this is the third of Hsien Weng’s annual reflections, after Musings and (Unsolicited) Advice from a Year One Lawyer (Octo…",
+          "published": "2026-12-13T05:00:00+00:00",
+          "citation": ""
+        },
+        {
+          "url": "https://lawgazette.com.sg/news/events/law-society-annual-dinner-2026/",
+          "title": "Law Society Annual Dinner 2026",
+          "description": "Game On at Our Annual Dinner 2026! On 30 October 2026, the Law Society of Singapore held its Annual Dinner at The Grand Copthorne Waterfront Hotel Singapore. This year, it was game on as we embraced…",
+          "published": "2026-12-12T07:00:00+00:00",
+          "citation": ""
+        },
+        {
+          "url": "https://lawgazette.com.sg/notices/disciplinary-tribunal-reports/dtr-dec-2026/",
+          "title": "Disciplinary Tribunal Reports",
+          "description": "In the matter of Chan Chun Hwee Allan, Advocate and Solicitor (the “Respondent”) The proceedings concerned the Respondent’s communications and hospital visit in connection with attempted service of d…",
+          "published": "2026-12-10T07:00:00+00:00",
+          "citation": ""
+        },
         {
           "url": "https://lawgazette.com.sg/feature/laws-empires-what-the-tea-leaves-tell-us/",
           "title": "Law’s Empires: What the Tea Leaves Tell Us",
           "description": "1. Drinking tea is an elemental pleasure that almost all Singaporeans share, even if we may favour different leaves, styles of brew, modes of presentation, choices of accompaniment or best times of d…",
           "published": "2026-11-15T08:00:00+00:00",
           "citation": ""
-        },
-        {
-          "url": "https://lawgazette.com.sg/feature/part-4-ethics-in-arbitration/",
-          "title": "Part 4, Ethics in Arbitration",
-          "description": "Foreign Lawyers Practising International Arbitration in Singapore In the third part of my three-part essay on the above topic, I mentioned that I intended to write a fourth part. This article is a co…",
-          "published": "2026-11-15T07:00:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "https://lawgazette.com.sg/feature/why-the-eu-ai-act-matters-for-international-arbitrations-in-singapore/",
-          "title": "Why the EU AI Act Matters for International Arbitrations in Singapore",
-          "description": "This article examines who the AI Act actually regulates in an arbitral context, how its reach may extend to Singapore-seated proceedings, what obligations may apply to participants outside the EU and…",
-          "published": "2026-11-15T06:00:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "https://lawgazette.com.sg/feature/beyond-precedents-the-high-stakes-reality-of-aviation-law-in-singapore/",
-          "title": "Beyond Precedents: The High-Stakes Reality of Aviation Law in Singapore",
-          "description": "Singapore’s rise as a global aviation hub has generated sophisticated legal work, yet the training of aviation lawyers has not kept pace. This article argues that competence in this field demands mor…",
-          "published": "2026-11-15T05:00:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "https://lawgazette.com.sg/practice/practice-matters/professional-ethics-digest-2026/",
-          "title": "Professional Ethics Digest 2026",
-          "description": "A Practical Resource for Everyday Ethical Issues The landscape of legal practice is fraught with complex ethical dilemmas, requiring legal practitioners to balance their duties to the court, their cl…",
-          "published": "2026-11-13T07:00:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "https://lawgazette.com.sg/practice/practice-matters/changes-to-practice-direction-3-3-11/",
-          "title": "Changes to Practice Direction 3.3.11",
-          "description": "Digital Payments from Client Accounts In line with the Monetary Authority of Singapore’s (MAS) transition towards electronic payments and the eventual cessation of SGD corporate cheque services, Rule…",
-          "published": "2026-11-13T06:00:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "https://lawgazette.com.sg/members/fiat-justitia/fiat-justitia-law-societys-honours-and-awards/",
-          "title": "Fiat Justitia: Law Society’s Honours and Awards",
-          "description": "Law Society’s Honours and Awards Former Chief Justice Chan Sek Keong at the unveiling of his portrait. In 2012 he was made Honorary Life Member of the Law Society. Honorary Life Members In 1968, acti…",
-          "published": "2026-11-12T07:00:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "https://lawgazette.com.sg/news/updates/a-review-of-the-2025-26-international-moots-season/",
-          "title": "A Review of the 2025/26 International Moots Season",
-          "description": "This is the 12th annual review1The previous reports can be found in “A review of the 2024/5 international moots season”, Law Gazette, September 2025. of Singapore’s performance in international moot…",
-          "published": "2026-11-12T06:00:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "https://lawgazette.com.sg/feature/the-deal-room-as-a-data-export/",
-          "title": "The Deal Room as a Data Export",
-          "description": "What Singapore Lawyers Should Know When Advising on the Acquisition of a PRC Business A Singapore buyer may encounter PRC data regulation before it acquires a single share. Uploading target records t…",
-          "published": "2026-10-15T07:00:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "https://lawgazette.com.sg/feature/therapeutic-justice-in-practice-reflections-from-the-bar/",
-          "title": "Therapeutic Justice in Practice: Reflections from the Bar",
-          "description": "I. The Shift to Therapeutic Justice-minded Lawyering Family law practice has shifted from an adversarial model to a paradigm that prioritises amicable means of dispute resolution wherever possible, p…",
-          "published": "2026-10-15T06:00:00+00:00",
-          "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/judgments-1": {
       "items": [
@@ -6300,7 +6300,7 @@
           "citation": "[2026] SGHCF 41"
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/notices-and-directions": {
       "items": [
@@ -6375,7 +6375,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/commentaries": {
       "items": [
@@ -6450,7 +6450,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.lexology.com/email/rss.aspx?tagType=5&tagRef=155&tagTitle=%20Singapore&extrajr=&extrawr=": {
       "items": [
@@ -6665,7 +6665,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/continuing-legal-education": {
       "items": [
@@ -6740,7 +6740,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Advocacy-and-Procedure": {
       "items": [
@@ -6815,7 +6815,7 @@
           "citation": "[2023] SAL Prac 4"
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Construction-and-Infrastructure": {
       "items": [
@@ -6890,7 +6890,7 @@
           "citation": "[2023] SAL Prac 21"
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Corporate": {
       "items": [
@@ -6965,7 +6965,7 @@
           "citation": "[2018] SAL Prac 7"
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Crime": {
       "items": [
@@ -7040,7 +7040,7 @@
           "citation": "[2023] SAL Prac 23"
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Employment-Law": {
       "items": [
@@ -7115,7 +7115,7 @@
           "citation": "[2023] SAL Prac 2"
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Family-and-Personal-Law": {
       "items": [
@@ -7190,7 +7190,7 @@
           "citation": "[2025] SAL Prac 33"
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Technology": {
       "items": [
@@ -7265,7 +7265,7 @@
           "citation": "[2024] SAL Prac 21"
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Insolvency-and-Restructuring": {
       "items": [
@@ -7340,7 +7340,7 @@
           "citation": "[2023] SAL Prac 22"
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Transportation": {
       "items": [
@@ -7415,7 +7415,7 @@
           "citation": "[2022] SAL Prac 26"
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/Singapore-Academy-of-Law-Journal/Current-Issue": {
       "items": [
@@ -7490,7 +7490,7 @@
           "citation": "(2026) 38 SAcLJ 675"
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.elitigation.sg/gd": {
       "items": [
@@ -7565,7 +7565,7 @@
           "citation": "[2026] SGHC(A) 32"
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.pdpc.gov.sg/api/listing-api?listingtype=enforcement_decisions&itemsperpage=20&pathname=/organisations/regulations-decisions/enforcement-decisions&sort=latest&page=1": {
       "items": [
@@ -7785,7 +7785,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/dominance-and-conduct/": {
       "items": [
@@ -7839,7 +7839,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/mergers-and-acquisitions/": {
       "items": [
@@ -7914,7 +7914,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/consumer-protection--fair-trading-/": {
       "items": [
@@ -7989,7 +7989,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/commitments-and-remedies/": {
       "items": [
@@ -8064,7 +8064,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/government-advisories/": {
       "items": [
@@ -8139,7 +8139,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/market-studies/": {
       "items": [
@@ -8158,7 +8158,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.mlaw.gov.sg/newsroom/news/": {
       "items": [
@@ -8233,7 +8233,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions": {
       "items": [
@@ -8308,7 +8308,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     },
     "https://www.ipos.gov.sg/manage-ip/resolveip-disputes-overview/legal-decisions/legal-decision-list/": {
       "items": [
@@ -8383,7 +8383,7 @@
           "citation": "[2026] SGIPOS 9"
         }
       ],
-      "last_success_utc": "2026-12-18T20:14:44.899+00:00"
+      "last_success_utc": "2026-12-19T19:26:10.518+00:00"
     }
   },
   "legacy": [
@@ -22134,6 +22134,160 @@
       "description": "(variation orders relating to division of former matrimonial property; re-determination of value; extension of time for transfer)",
       "published": "2026-12-15T16:00:00+00:00",
       "citation": "[2026] SGFC 160"
+    },
+    {
+      "url": "https://www.singaporelawwatch.sg/Headlines/NSF-who-went-AWOL-to-fight-in-Russia-Ukraine-war-jailed-for-3-years-and-6-months",
+      "title": "NSF who went AWOL to fight in Russia-Ukraine war jailed for 3 years and 6 months",
+      "description": "A Singaporean full-time national serviceman who went to Ukraine and took part in its war with Russia has been sentenced to three years and six months’ jail.",
+      "published": "2026-12-18T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.singaporelawwatch.sg/Headlines/Only-1-in-5-companies-listed-on-SGX-meet-enhanced-disclosure-requirements-Study",
+      "title": "Only 1 in 5 companies listed on SGX meet enhanced disclosure requirements: Study",
+      "description": "The study found that some 55% of SGX-listed companies named their remuneration indicators for their executives.",
+      "published": "2026-12-18T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://shorturl.at/Gllio",
+      "title": "[SAL Ann Rev]: Contract Law",
+      "description": "This article encapsulates and evaluates the 2025 decisions of the Singapore courts on contract law. It is authored by Professor Tham Chee Ho and Associate Professor Tan Zhong Xing.",
+      "published": "2026-12-18T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://dentons.rodyk.com/en/insights/alerts/2026/december/14/certainty-and-conscience",
+      "title": "Certainty and conscience",
+      "description": "This article looks at the development of the doctrine of Ex parte James from its origins in Victorian bankruptcy law to its modern incarnation and argues that the doctrine’s enduring significance lie…",
+      "published": "2026-12-18T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.allenandgledhill.com/sg/publication/articles/34916/siew-2026-new-energy-infrastructure-decarbonisation-and-regulatory-initiatives",
+      "title": "SIEW 2026: New energy infrastructure, decarbonisation, and regulatory initiatives",
+      "description": "This update captures some of the key developments which were announced at the Singapore International Energy Week 2026 aimed to strengthen energy security, accelerate power sector decarbonisation, an…",
+      "published": "2026-12-18T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.singaporelawwatch.sg/Portals/0/Docs/Judgments/2026/[2026]%20SGHC(I)%2028.pdf",
+      "title": "DYX  v DYY and another matter [2026] SGHC(I) 28",
+      "description": "Civil Procedure — Costs | Decision Date: 17 Dec 2026",
+      "published": "2026-12-18T10:30:00+00:00",
+      "citation": "[2026] SGHC(I) 28"
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL-Supp/S927-2026/Published/20261217?DocDate=20261217",
+      "title": "Road Traffic (Public Service Vehicles) (Amendment No. 2) Rules 2026 (S 927 of 2026)",
+      "description": "Published: 17 Dec 2026",
+      "published": "2026-12-18T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL-Supp/S926-2026/Published/20261217?DocDate=20261217",
+      "title": "Bus Services Industry (Bus Service Licence) (Amendment) Regulations 2026 (S 926 of 2026)",
+      "description": "Published: 17 Dec 2026",
+      "published": "2026-12-18T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL-Supp/S925-2026/Published/20261217?DocDate=20261217",
+      "title": "Medical and Elderly Care Endowment Schemes (Medifund Committees) (Amendment No. 8) Order 2026 (S 925 of 2026)",
+      "description": "Published: 17 Dec 2026",
+      "published": "2026-12-18T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL-Supp/S924-2026/Published/20261217?DocDate=20261217",
+      "title": "Medical and Elderly Care Endowment Schemes (Approved Institutions) (Amendment No. 8) Notification 2026 (S 924 of 2026)",
+      "description": "Published: 17 Dec 2026",
+      "published": "2026-12-18T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL-Supp/S923-2026/Published/20261217?DocDate=20261217",
+      "title": "Singapore Academy of Law (Stakeholding) (Amendment) Rules 2026 (S 923 of 2026)",
+      "description": "Published: 17 Dec 2026",
+      "published": "2026-12-18T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL-Supp/S922-2026/Published/20261217?DocDate=20261217",
+      "title": "Singapore Academy of Law (Conveyancing Money) (Amendment) Rules 2026 (S 922 of 2026)",
+      "description": "Published: 17 Dec 2026",
+      "published": "2026-12-18T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "http://www.singaporelawwatch.sg/Portals/0/Docs/Judgments/2026/[2026]%20SGHC(I)%2028.pdf",
+      "title": "DYX  v DYY and another matter [2026] SGHC(I) 28",
+      "description": "",
+      "published": "2026-12-18T02:30:00+00:00",
+      "citation": "[2026] SGHC(I) 28"
+    },
+    {
+      "url": "https://www.lexology.com/library/detail.aspx?g=88c99119-babd-4f1b-8a47-3157989f48a2",
+      "title": "Five Key Takeaways on APAC Regulation, Age Assurance, and AI Governance",
+      "description": "",
+      "published": "2026-12-17T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.lexology.com/library/detail.aspx?g=6df8228e-aa3a-471a-aeb5-a6bd21a4f0c0",
+      "title": "Cryptocurrency Fraud and Digital Asset Recovery: Beyond the Freezing Injunction - A Singapore Perspective",
+      "description": "",
+      "published": "2026-12-17T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.lexology.com/library/detail.aspx?g=da253cae-b657-4545-bd23-dfdf4dd5999a",
+      "title": "Singapore’s Employment Claims Tribunals: Retirement and re-employment - reaching retirement age does not automatically end employment - JIS v JIT [2026] SGECT 5",
+      "description": "",
+      "published": "2026-12-17T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.lexology.com/library/detail.aspx?g=e33fc18b-f2cf-49d4-8bf3-1de7815aa8aa",
+      "title": "China Issues New Regulations on Cross-border Gambling, Effective from 1 January 2027",
+      "description": "",
+      "published": "2026-12-16T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.lexology.com/library/detail.aspx?g=96d68791-735d-4205-844f-0b50ff97c2aa",
+      "title": "Competing Nominees for Private Trustee in Bankruptcy: High Court Sets Out Test to Determine Appointment",
+      "description": "",
+      "published": "2026-12-15T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Transportation/ctl/eFirstSALPDFJournalView/mid/598/ArticleId/2296/Citation/JournalsOnlinePDF",
+      "title": "Spent Security, Bargained Property – Re Da Shun Shipping (Pte) Ltd [2026] SGHC 75 [case comment]",
+      "description": "",
+      "published": "2026-12-17T16:00:00+00:00",
+      "citation": "[2026] SAL Prac 37"
+    },
+    {
+      "url": "https://www.elitigation.sg/gd/s/2026_SGFC_164",
+      "title": "YKK v YKL",
+      "description": "Family Law – Child – Relocation",
+      "published": "2026-12-17T16:00:00+00:00",
+      "citation": "[2026] SGFC 164"
+    },
+    {
+      "url": "https://www.elitigation.sg/gd/s/2026_SGDC_407",
+      "title": "PP v. Buvan S/O Manogaren",
+      "description": "Criminal procedure and sentencing – Sentencing – Cheating – s 420 Penal Code 1871 – Rental scam",
+      "published": "2026-12-17T16:00:00+00:00",
+      "citation": "[2026] SGDC 407"
+    },
+    {
+      "url": "https://www.elitigation.sg/gd/s/2026_SGFC_162",
+      "title": "YOS v YOT",
+      "description": "Evidence — Adverse inferences · Family Law — Maintenance — Wife",
+      "published": "2026-12-17T16:00:00+00:00",
+      "citation": "[2026] SGFC 162"
     }
   ]
 }
