@@ -480,7 +480,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.singaporelawwatch.sg/Portals/0/RSS/Judgments.xml": {
       "items": [
@@ -1192,7 +1192,7 @@
           "citation": "[2026] SGHC 201"
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.singaporelawwatch.sg/Portals/0/RSS/Commentaries.xml": {
       "items": [
@@ -2184,10 +2184,45 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.singaporelawwatch.sg/Portals/0/RSS/Headlines.xml": {
       "items": [
+        {
+          "url": "https://www.singaporelawwatch.sg/Headlines/Judge-appoints-trio-to-manage-affairs-of-76-year-old-woman-with-80m-fortune-and-dementia",
+          "title": "Judge appoints trio to manage affairs of 76-year-old woman with $80m fortune and dementia",
+          "description": "Under the Family Justice Courts ruling, the woman’s niece will handle her personal welfare, while a lawyer and an accountant will manage her financial matters.",
+          "published": "2026-12-24T00:00:00+00:00",
+          "citation": ""
+        },
+        {
+          "url": "https://www.singaporelawwatch.sg/Headlines/Healthcare-providers-to-stop-using-NRIC-numbers-as-proof-of-identity-from-Jan-1",
+          "title": "Healthcare providers to stop using NRIC numbers as proof of identity from Jan 1",
+          "description": "From Jan 1, 2027, healthcare providers will no longer use full or partial NRIC numbers to authenticate patient identity.",
+          "published": "2026-12-24T00:00:00+00:00",
+          "citation": ""
+        },
+        {
+          "url": "https://www.singaporelawwatch.sg/Headlines/Singapore-competition-watchdog-grants-conditional-approval-for-SUTL-to-buy-Marina-at-Keppel-Bay",
+          "title": "Singapore competition watchdog grants conditional approval for SUTL to buy Marina at Keppel Bay",
+          "description": "Final commitments by firm that the Competition and Consumer Commission of Singapore (CCS) accepted include a price cap on the increase of wet berthing rates.",
+          "published": "2026-12-24T00:00:00+00:00",
+          "citation": ""
+        },
+        {
+          "url": "https://store.lawnet.com/publications-category/publications-products/law-books/singapore-court-series/the-singapore-judiciary-a-bicentennial-history-all.html?utm_source=slw_edm&utm_medium=slwadv&utm_campaign=2026dec-ap_bicentennialhistory-slw_edm-slwadv-&utm_id=ap_bicentennialhistory",
+          "title": "ADV: Out now: The Singapore Judiciary – A Bicentennial History",
+          "description": "Launched at the Global Rule of Law Conference, The Singapore Judiciary – A Bicentennial History offers a compelling account of the courts, judges and legal principles that have shaped Singapore’s jus…",
+          "published": "2026-12-24T00:00:00+00:00",
+          "citation": ""
+        },
+        {
+          "url": "https://store.lawnet.com/events/lecture/ai-workshop-for-legal-professionals.html?utm_source=slw_edm&utm_medium=slwadv&utm_campaign=2026sep-cdsp_aiworkshopall-slw_edm-slwadv-&utm_id=cdsp_aiworkshopall",
+          "title": "ADV: AI Workshop for Legal Professionals",
+          "description": "Get hands-on with AI in a practical, in-person workshop designed specifically for legal professionals. From research and drafting to contract analysis, you will learn how to apply AI tools confidentl…",
+          "published": "2026-12-24T00:00:00+00:00",
+          "citation": ""
+        },
         {
           "url": "https://www.singaporelawwatch.sg/Headlines/Court-dismisses-appeal-by-New-Ubin-Group-co-founder-who-ran-red-light-and-fatally-struck-cyclist",
           "title": "Court dismisses appeal by New Ubin Group co-founder who ran red light and fatally struck cyclist",
@@ -2311,20 +2346,6 @@
           "url": "https://www.singaporelawwatch.sg/Headlines/Personal-data-of-about-80000-customers-of-Chan-Brothers-Group-exposed-after-data-breach",
           "title": "Personal data of about 80,000 customers of Chan Brothers Group exposed after data breach",
           "description": "Chan Brothers on Dec 16 said the information potentially exposed by the data breach includes passport details, e-mail addresses and contact numbers.",
-          "published": "2026-12-17T00:00:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "https://store.lawnet.com/publications-category/publications-products/law-books/singapore-court-series/the-singapore-judiciary-a-bicentennial-history-all.html?utm_source=slw_edm&utm_medium=slwadv&utm_campaign=2026dec-ap_bicentennialhistory-slw_edm-slwadv-&utm_id=ap_bicentennialhistory",
-          "title": "ADV: Out now: The Singapore Judiciary – A Bicentennial History",
-          "description": "Launched at the Global Rule of Law Conference, The Singapore Judiciary – A Bicentennial History offers a compelling account of the courts, judges and legal principles that have shaped Singapore’s jus…",
-          "published": "2026-12-17T00:00:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "https://store.lawnet.com/events/lecture/ai-workshop-for-legal-professionals.html?utm_source=slw_edm&utm_medium=slwadv&utm_campaign=2026sep-cdsp_aiworkshopall-slw_edm-slwadv-&utm_id=cdsp_aiworkshopall",
-          "title": "ADV: AI Workshop for Legal Professionals",
-          "description": "Get hands-on with AI in a practical, in-person workshop designed specifically for legal professionals. From research and drafting to contract analysis, you will learn how to apply AI tools confidentl…",
           "published": "2026-12-17T00:00:00+00:00",
           "citation": ""
         },
@@ -2719,30 +2740,9 @@
           "description": "Derek Khor Boon Chun will also receive two strokes of the cane. The 41-year-old pleaded guilty to five charges, including etomidate possession, drug consumption, drug trafficking and driving under di…",
           "published": "2026-11-24T00:01:00+00:00",
           "citation": ""
-        },
-        {
-          "url": "https://www.singaporelawwatch.sg/Headlines/Arrests-of-girls-and-young-women-hit-5-year-high-in-2025-cheating-theft-among-top-offences",
-          "title": "Arrests of girls and young women hit 5-year high in 2025; cheating, theft among top offences",
-          "description": "The increase in arrests of girls and young women was consistent with the rise in the overall youth offending rate in 2025, in which about one in four offenders was female.",
-          "published": "2026-11-23T00:01:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "https://www.singaporelawwatch.sg/Headlines/YMCA-portal-breached-data-of-over-13000-people-may-be-affected-says-association",
-          "title": "YMCA portal breached, data of over 13,000 people may be affected, says association",
-          "description": "The affected system was taken offline on Oct 19 and the organisation has engaged cybersecurity experts to investigate the incident, YMCA said.",
-          "published": "2026-11-23T00:01:00+00:00",
-          "citation": ""
-        },
-        {
-          "url": "https://www.singaporelawwatch.sg/Headlines/AI-tool-Artex-hijacked-for-hacking-globally-drawing-FBI-warning-is-Singapore-vulnerable-askST",
-          "title": "AI tool Artex hijacked for hacking globally, drawing FBI warning; is Singapore vulnerable?: askST",
-          "description": "Republic must heed threat as AI tool Artex gets hijacked for hacking globally: Experts",
-          "published": "2026-11-23T00:01:00+00:00",
-          "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://sso.agc.gov.sg/What's-New/New-Legislation/RSS": {
       "items": [
@@ -6315,7 +6315,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://smulexicon.com/feed/": {
       "items": [
@@ -6390,7 +6390,7 @@
           "citation": "[2025] SGCA 28"
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://singaporeinternationalarbitration.wordpress.com/feed/": {
       "items": [
@@ -6465,7 +6465,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://lawgazette.com.sg/feed/": {
       "items": [
@@ -6540,7 +6540,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/judgments-1": {
       "items": [
@@ -6615,7 +6615,7 @@
           "citation": "[2026] SGHCF 42"
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/notices-and-directions": {
       "items": [
@@ -6690,7 +6690,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/commentaries": {
       "items": [
@@ -6765,7 +6765,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.lexology.com/email/rss.aspx?tagType=5&tagRef=155&tagTitle=%20Singapore&extrajr=&extrawr=": {
       "items": [
@@ -6980,7 +6980,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.singaporelawwatch.sg/Results/rss/category/426/continuing-legal-education": {
       "items": [
@@ -7055,7 +7055,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Advocacy-and-Procedure": {
       "items": [
@@ -7130,7 +7130,7 @@
           "citation": "[2023] SAL Prac 4"
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Construction-and-Infrastructure": {
       "items": [
@@ -7205,7 +7205,7 @@
           "citation": "[2023] SAL Prac 21"
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Corporate": {
       "items": [
@@ -7280,7 +7280,7 @@
           "citation": "[2018] SAL Prac 7"
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Crime": {
       "items": [
@@ -7355,7 +7355,7 @@
           "citation": "[2023] SAL Prac 23"
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Employment-Law": {
       "items": [
@@ -7430,7 +7430,7 @@
           "citation": "[2023] SAL Prac 2"
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Family-and-Personal-Law": {
       "items": [
@@ -7505,7 +7505,7 @@
           "citation": "[2025] SAL Prac 33"
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Technology": {
       "items": [
@@ -7580,7 +7580,7 @@
           "citation": "[2024] SAL Prac 21"
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Insolvency-and-Restructuring": {
       "items": [
@@ -7655,7 +7655,7 @@
           "citation": "[2023] SAL Prac 22"
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/SAL-Practitioner/Transportation": {
       "items": [
@@ -7730,7 +7730,7 @@
           "citation": "[2022] SAL Prac 26"
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://journalsonline.academypublishing.org.sg/Journals/Singapore-Academy-of-Law-Journal/Current-Issue": {
       "items": [
@@ -7805,7 +7805,7 @@
           "citation": "(2026) 38 SAcLJ 675"
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.elitigation.sg/gd": {
       "items": [
@@ -7880,7 +7880,7 @@
           "citation": "[2026] SGFC 164"
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.pdpc.gov.sg/api/listing-api?listingtype=enforcement_decisions&itemsperpage=20&pathname=/organisations/regulations-decisions/enforcement-decisions&sort=latest&page=1": {
       "items": [
@@ -8100,7 +8100,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/dominance-and-conduct/": {
       "items": [
@@ -8154,7 +8154,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/mergers-and-acquisitions/": {
       "items": [
@@ -8229,7 +8229,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/consumer-protection--fair-trading-/": {
       "items": [
@@ -8304,7 +8304,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/commitments-and-remedies/": {
       "items": [
@@ -8379,7 +8379,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/government-advisories/": {
       "items": [
@@ -8454,7 +8454,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.ccs.gov.sg/case-register/public-register/market-studies/": {
       "items": [
@@ -8473,7 +8473,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.mlaw.gov.sg/newsroom/news/": {
       "items": [
@@ -8548,7 +8548,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions": {
       "items": [
@@ -8623,7 +8623,7 @@
           "citation": ""
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     },
     "https://www.ipos.gov.sg/manage-ip/resolveip-disputes-overview/legal-decisions/legal-decision-list/": {
       "items": [
@@ -8698,7 +8698,7 @@
           "citation": "[2026] SGIPOS 9"
         }
       ],
-      "last_success_utc": "2026-12-24T20:57:13.770+00:00"
+      "last_success_utc": "2026-12-25T21:00:13.023+00:00"
     }
   },
   "legacy": [
@@ -23156,6 +23156,517 @@
       "description": "Composition · Fast and Safe Remittance Pte Ltd, Bez Impex Pte Ltd (trading as JC Global), Atlantic Partners Asia (SG) Pte. Ltd., ATT Remit Pte Ltd, OFX Singapore Pte. Limited, Payoutt Frontier Pte. L…",
       "published": "2026-12-22T16:00:00+00:00",
       "citation": ""
+    },
+    {
+      "url": "https://www.singaporelawwatch.sg/Headlines/Judge-appoints-trio-to-manage-affairs-of-76-year-old-woman-with-80m-fortune-and-dementia",
+      "title": "Judge appoints trio to manage affairs of 76-year-old woman with $80m fortune and dementia",
+      "description": "Under the Family Justice Courts ruling, the woman’s niece will handle her personal welfare, while a lawyer and an accountant will manage her financial matters.",
+      "published": "2026-12-24T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.singaporelawwatch.sg/Headlines/Healthcare-providers-to-stop-using-NRIC-numbers-as-proof-of-identity-from-Jan-1",
+      "title": "Healthcare providers to stop using NRIC numbers as proof of identity from Jan 1",
+      "description": "From Jan 1, 2027, healthcare providers will no longer use full or partial NRIC numbers to authenticate patient identity.",
+      "published": "2026-12-24T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.singaporelawwatch.sg/Headlines/Singapore-competition-watchdog-grants-conditional-approval-for-SUTL-to-buy-Marina-at-Keppel-Bay",
+      "title": "Singapore competition watchdog grants conditional approval for SUTL to buy Marina at Keppel Bay",
+      "description": "Final commitments by firm that the Competition and Consumer Commission of Singapore (CCS) accepted include a price cap on the increase of wet berthing rates.",
+      "published": "2026-12-24T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://shorturl.at/rTTeE",
+      "title": "[SAL Prac (Transportation)]: Spent Security, Bargained Property – Re Da Shun Shipping (Pte) Ltd [2026] SGHC 75 [case comment]",
+      "description": "When an insolvent shipowner’s vessel is sold, who takes the surplus: a co-borrower who paid down part of the owner’s debt or banks holding unserved admiralty writs against the vessel? This case comme…",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": "[2026] SGHC 75"
+    },
+    {
+      "url": "https://www.singaporelawwatch.sg/Portals/0/Commentaries/RajahTann/2612-13%20MAS%20Issues%20Guide%20on%20the%20Tokenisation%20of%20Bank%20Deposits.pdf",
+      "title": "MAS issues guide on the tokenisation of bank deposits",
+      "description": "The guide comes against the backdrop of growing interest among banks in using distributed ledger technology or similar technology to represent or constitute deposits as digital tokens.",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.wongpartnership.com/frontend/web/upload/2026/12/21/SGXRegCotoRequireIssuerstoFacilitateShareholder-RequisitionedMeetings1797816548.pdf",
+      "title": "SGX RegCo to require issuers to facilitate shareholder-requisitioned meetings",
+      "description": "Pursuant to a 2024 consultation on facilitating shareholder-requisitioned meetings, the Singapore Exchange Regulation will introduce a new listing rule, Rule 730A(5) which requires listed issuers to…",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.singaporelawwatch.sg/Portals/0/Docs/Judgments/2026/[2026]%20SGCA(I)%206.pdf",
+      "title": "South Pacific Oil Ltd v Pacific Islands Energy Pte Ltd [2026] SGCA(I) 6",
+      "description": "Arbitration — Award | Decision Date: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": "[2026] SGCA(I) 6"
+    },
+    {
+      "url": "https://www.singaporelawwatch.sg/Portals/0/Docs/Judgments/2026/[2026]%20SGHC%20262.pdf",
+      "title": "O’Connor, Christopher Bryan v Sandar Aung and another [2026] SGHC 262",
+      "description": "Contract — Formation ; Restitution — Unjust enrichment  | Decision Date: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": "[2026] SGHC 262"
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/26-2019-RG4?DocDate=20261222",
+      "title": "CareShield Life and Long-Term Care (Supplement Scheme) Regulations 2020 (2 26 of 2019)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/26-2019-RG1?DocDate=20261223",
+      "title": "CareShield Life and Long-Term Care (Long-Term Care Support Fund — Prescribed Public Schemes) Regulations 2019 (2 26 of 2019)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/26-2019-RG2?DocDate=20261223",
+      "title": "CareShield Life and Long-Term Care (Disability Assessment Fees) Regulations 2020 (2 26 of 2019)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/26-2019-RG3?DocDate=20261223",
+      "title": "CareShield Life and Long-Term Care (CSHL Scheme) Regulations 2020 (2 26 of 2019)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/26-2019-N1?DocDate=20261223",
+      "title": "CareShield Life and Long-Term Care (Specified Amount under Section 15(3)) Notification 2020 (2 26 of 2019)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/26-2019-RG6?DocDate=20261223",
+      "title": "CareShield Life and Long-Term Care (Transitional Provisions for former ElderShield Scheme and former ElderShield Supplement Scheme) Regulations 2021 (2 26 of 2019)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/26-2019-N2?DocDate=20261223",
+      "title": "CareShield Life and Long-Term Care (Transfer Date) Notification 2021 (2 26 of 2019)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/26-2019-OR1?DocDate=20261223",
+      "title": "CareShield Life and Long-Term Care (Prescribed Period under Section 6(1)(c)(ii)) Order 2021 (2 26 of 2019)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/26-2019-RG5/Historical/20261223?DocDate=20261222",
+      "title": "CareShield Life and Long-Term Care (ElderShield Scheme) Regulations 2021 (2 26 of 2019)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/10-2018-OR1?DocDate=20261222",
+      "title": "Enterprise Singapore Board (Textile Levy) Order 2018 (1 10 of 2018)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/10-2018-N1?DocDate=20261222",
+      "title": "Enterprise Singapore Board (Accreditation Marks) Notification 2018 (1 10 of 2018)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/10-2018-N2?DocDate=20261222",
+      "title": "Enterprise Singapore Board (Certification Marks) Notification 2018 (1 10 of 2018)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/27-2016-RG2?DocDate=20261222",
+      "title": "Credit Bureau Regulations 2021 (2 27 of 2016)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/27-2016-RG1?DocDate=20261222",
+      "title": "Credit Bureau (Composition of Offences) Regulations 2021 (2 27 of 2016)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/4-2015-N1?DocDate=20261222",
+      "title": "MediShield Life Scheme (Specified Amount for Payment to Proper Claimant) Notification 2015 (4 4 of 2015)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/4-2015-RG2?DocDate=20261222",
+      "title": "MediShield Life Scheme (Private Medical Insurance Scheme) Regulations 2015 (4 4 of 2015)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/4-2015-RG3?DocDate=20261222",
+      "title": "MediShield Life Scheme (Premium Recovery) Regulations 2016 (4 4 of 2015)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/4-2015-RG4?DocDate=20261222",
+      "title": "MediShield Life Scheme (Scheme for Overseas Singapore Citizens) Regulations 2016 (4 4 of 2015)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/4-2015-RG5?DocDate=20261222",
+      "title": "MediShield Life Scheme (Disclosure of Information) Regulations 2017 (4 4 of 2015)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/43-2014-RG1?DocDate=20261222",
+      "title": "Pioneer Generation and Merdeka Generation Funds (Appeals Panel) Regulations 2015 (4 43 of 2014)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/43-2014-RG2?DocDate=20261223",
+      "title": "Pioneer Generation and Merdeka Generation Funds (Composition of Offences) Regulations 2015 (4 43 of 2014)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/43-2014-RG3/Historical/20261223?DocDate=20261222",
+      "title": "Pioneer Generation and Merdeka Generation Funds (Pioneer Generation and Merdeka Generation Benefits) Regulations 2015 (4 43 of 2014)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/15-2011-RG2?DocDate=20261222",
+      "title": "Deposit Insurance and Policy Owners’ Protection Schemes (Deposit Insurance) Regulations 2011 (1 15 of 2011)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/15-2011-RG1?DocDate=20261222",
+      "title": "Deposit Insurance and Policy Owners’ Protection Schemes (Deposit Insurance) (Composition of Offences) Regulations 2011 (1 15 of 2011)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/15-2011-N1?DocDate=20261222",
+      "title": "Deposit Insurance and Policy Owners’ Protection Schemes (Designation of Deposit Insurance and Policy Owners’ Protection Fund Agency) Notification 2011 (1 15 of 2011)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/15-2011-OR1?DocDate=20261222",
+      "title": "Deposit Insurance and Policy Owners’ Protection Schemes (Additional Premium Contribution) Order 2011 (1 15 of 2011)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/6-2011-OR1?DocDate=20261222",
+      "title": "Amusement Rides Safety (Exemption) Order 2011 (6 6 of 2011)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/6-2011-RG3?DocDate=20261222",
+      "title": "Amusement Rides Safety (Composition of Offences) Regulations 2011 (6 6 of 2011)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/6-2011-RG2?DocDate=20261222",
+      "title": "Amusement Rides Safety (Fire and Rescue Management System) Regulations 2011 (6 6 of 2011)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/6-2011-RG1?DocDate=20261222",
+      "title": "Amusement Rides Safety Regulations 2011 (6 6 of 2011)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/4-2004-R1?DocDate=20261222",
+      "title": "Accountants (Public Accountants) Rules 2004 (4 4 of 2004)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/336-RG4?DocDate=20261222",
+      "title": "Trust Companies Regulations 2005 (3 336 of RG4?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/336-RG1?DocDate=20261222",
+      "title": "Trust Companies (Exemption) Regulations 2005 (3 336 of RG1?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/211-RG1?DocDate=20261222",
+      "title": "Oaths and Declarations (Prescribed Persons) Regulations 2001 (2 211 of RG1?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/111-RG3?DocDate=20261222",
+      "title": "Deposit Insurance and Policy Owners’ Protection Schemes (Policy Owners’ Protection Scheme) Regulations 2011 (1 111 of RG3?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/59-RG3?DocDate=20261222",
+      "title": "Control of Vectors and Pesticides (Registration, Licensing and Certification) Regulations 2000 (5 59 of RG3?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/59-RG2?DocDate=20261222",
+      "title": "Control of Vectors and Pesticides (Prescribed Form) Regulations 1998 (5 59 of RG2?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/59-RG1?DocDate=20261222",
+      "title": "Control of Vectors and Pesticides (Composition of Offences) Regulations 2000 (5 59 of RG1?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/19-RG5?DocDate=20261222",
+      "title": "Banking Regulations 2001 (1 19 of RG5?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/19-RG8?DocDate=20261222",
+      "title": "Banking (Credit Card and Charge Card) Regulations 2013 (1 19 of RG8?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/19-RG6?DocDate=20261222",
+      "title": "Banking (Corporate Governance) Regulations 2005 (1 19 of RG6?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/19-N1?DocDate=20261222",
+      "title": "Banking (Fees) Notification 2003 (1 19 of N1?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/19-O1-19-1970-O1?DocDate=20261222",
+      "title": "Banking (Exemption from Sections 15A and 15B) (Consolidation) Order 2026 (1 19 of O1)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/19-RG9?DocDate=20261222",
+      "title": "Banking (Merchant Banks) Regulations 2021 (1 19 of RG9?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/19-RG7?DocDate=20261222",
+      "title": "Banking (Exemption from Section 29(4) and (5)) Regulations 2009 (1 19 of RG7?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/19-RG4?DocDate=20261222",
+      "title": "Banking (Inducement to Use Credit Card or Charge Card for Purchase of Residential Property) Regulations 2002 (1 19 of RG4?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/19-RG2?DocDate=20261222",
+      "title": "Banking (Publication and Provision of Accounts) Regulations 1993 (1 19 of RG2?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/19-RG1?DocDate=20261222",
+      "title": "Banking (Clearing House) Regulations 1982 (1 19 of RG1?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/2-R5?DocDate=20261222",
+      "title": "Accountants (Accounting Corporations, Accounting Firms and Accounting LLPs) Rules 2006 (2 2 of R5?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/77B-RG4?DocDate=20261222",
+      "title": "Deposit Insurance and Policy Owners’ Protection Schemes (Policy Owners’ Protection) (Maximum Compensation) Regulations 2019 (7 77B of RG4?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/176A-RG1?DocDate=20261222",
+      "title": "MediShield Life Scheme Regulations 2015 (1 176A of RG1?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/176A-RG1/Historical/20261223?DocDate=20261222",
+      "title": "MediShield Life Scheme Regulations 2015 (1 176A of RG1)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/31C-RG5?DocDate=20261222",
+      "title": "CareShield Life and Long-Term Care (ElderShield Scheme) Regulations 2021 (3 31C of RG5?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/126B-RG1?DocDate=20261222",
+      "title": "Home Affairs Uniformed Services (INVEST Fund) Regulations 2001 (1 126B of RG1?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/126B-RG2?DocDate=20261222",
+      "title": "Home Affairs Uniformed Services (INVEST Plan) Regulations 2001 (1 126B of RG2?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/31A-RG2?DocDate=20261222",
+      "title": "Business Trusts Regulations 2005 (3 31A of RG2?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/31A-RG1?DocDate=20261222",
+      "title": "Business Trusts (Summary Financial Statement) Regulations 2005 (3 31A of RG1?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://sso.agc.gov.sg//SL/230A-RG3?DocDate=20261222",
+      "title": "Pioneer Generation and Merdeka Generation Funds (Pioneer Generation and Merdeka Generation Benefits) Regulations 2015 (2 230A of RG3?DocDate=20261222)",
+      "description": "Published: 23 Dec 2026",
+      "published": "2026-12-24T10:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "http://www.singaporelawwatch.sg/Portals/0/Docs/Judgments/2026/[2026]%20SGCA(I)%206.pdf",
+      "title": "South Pacific Oil Ltd v Pacific Islands Energy Pte Ltd [2026] SGCA(I) 6",
+      "description": "",
+      "published": "2026-12-24T02:30:00+00:00",
+      "citation": "[2026] SGCA(I) 6"
+    },
+    {
+      "url": "http://www.singaporelawwatch.sg/Portals/0/Docs/Judgments/2026/[2026]%20SGHC%20262.pdf",
+      "title": "O’Connor, Christopher Bryan v Sandar Aung and another [2026] SGHC 262",
+      "description": "",
+      "published": "2026-12-24T02:30:00+00:00",
+      "citation": "[2026] SGHC 262"
+    },
+    {
+      "url": "http://www.singaporelawwatch.sg/Portals/0/Commentaries/RajahTann/2612-13%20MAS%20Issues%20Guide%20on%20the%20Tokenisation%20of%20Bank%20Deposits.pdf",
+      "title": "MAS issues guide on the tokenisation of bank deposits",
+      "description": "",
+      "published": "2026-12-24T02:30:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.lexology.com/library/detail.aspx?g=15b6c2a8-a71e-48cb-a558-5c87aaf2e7b2",
+      "title": "ReSolution Issue 50",
+      "description": "",
+      "published": "2026-12-24T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.lexology.com/library/detail.aspx?g=0aef2a65-def3-4595-acda-79f52bbac543",
+      "title": "The M&A playbook: Article 02 | the drag-along right - when the last 20% can make or break a deal",
+      "description": "",
+      "published": "2026-12-22T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.lexology.com/library/detail.aspx?g=6450bffa-1859-4877-8b41-2f7f0db53cda",
+      "title": "The M&A playbook: bài 02 | drag-along right - khi 20% cổ phần còn lại quyết định số phận thương vụ",
+      "description": "",
+      "published": "2026-12-22T00:00:00+00:00",
+      "citation": ""
+    },
+    {
+      "url": "https://www.elitigation.sg/gd/s/2026_SGFC_166",
+      "title": "XDF v XDG",
+      "description": "Family Law – Maintenance – Enforcement of maintenance order – Child maintenance payable to mother – Father making direct transfers to children instead – Whether direct payments discharged court-order…",
+      "published": "2026-12-22T16:00:00+00:00",
+      "citation": "[2026] SGFC 166"
     }
   ]
 }
